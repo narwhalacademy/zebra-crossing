@@ -976,3 +976,248 @@ Si creus que el trajecte comporta riscos, revisa l'apartat *Participa en una man
 
 ---
 
+### 🛫 Travessa una frontera internacional
+
+- **Abans de sortir, fes una còpia de seguretat i deixa-la a casa.** Així podràs recuperar les dades si perds algun dispositiu durant el viatge.
+- **Porta només les dades que necessitis.** Si et retenen un dispositiu, també limites la informació de terceres persones que hi queda exposada.
+  - Repassa l'escenari *Fes neteja de missatges i dades antics*.
+  - Si utilitzes 1Password, el [mode de viatge](https://support.1password.com/travel-mode/) et permet retirar temporalment del dispositiu les caixes fortes que no et caldran.
+  - Pots tancar la sessió d'alguns comptes i desinstal·lar aplicacions. Comprova abans com recuperaràs l'accés, sobretot si necessites un segon factor d'autenticació. Reinicia el telèfon després dels canvis. Si et va bé, anota en un paper què has canviat i deixa'l a casa.
+  - Si tens prou pressupost i prefereixes un telèfon de viatge, configura'l des de zero. Afegeix-hi les aplicacions i els comptes a mesura que et facin falta. Comença almenys un mes abans i fes-lo servir com a telèfon principal durant una setmana per comprovar que no et falta res.
+- **Revisa els perfils públics de les xarxes socials.** En alguns passos fronterers els poden consultar. Mira què hi veu algú que no et segueix. Valora arxivar publicacions antigues que es puguin malinterpretar i revisa amb un o dos mesos d'antelació les preferències de recomanació de continguts.
+- **Endú-te només els dispositius imprescindibles.** Si viatges per feina, potser en tens prou amb els de l'empresa. Si pots fer totes les gestions amb el mòbil o la tauleta, pots deixar el portàtil a casa.
+- **Revisa els adhesius dels dispositius.** Un símbol o un lema es pot interpretar de manera diferent en un altre país.
+- **Decideix abans de sortir què faràs si et demanen que desbloquegis un dispositiu.** Els controls i les conseqüències de negar-t'hi varien segons el lloc i la teva situació. Si tens dubtes, demana assessorament jurídic abans del viatge.
+- **Valora apagar els dispositius durant el pas fronterer.** Si el disc està xifrat, suspendre l'ordinador pot deixar les claus de xifratge a la memòria. En molts mòbils, després de reiniciar cal introduir el codi abans de poder tornar a fer servir la cara o l'empremta.
+  - **GNU/Linux:** si utilitzes LUKS, comprova abans de sortir que saps desbloquejar el disc després d'una apagada completa. Tingues en compte la distribució del teclat a la pantalla de desbloqueig.
+- **Si necessites tenir el telèfon encès**, pots reiniciar-lo i activar el mode d'avió. Comprova també si la Wi-Fi continua activa. Sense connexió, no es descarregaran missatges ni fitxers nous.
+- **Si et preocupa perdre l'equipatge**, pots posar-hi una etiqueta localitzadora.
+- **Comunica el número de vol i l'hora prevista d'arribada a algú de confiança.** Acordeu en quins moments us posareu en contacte, per exemple, després del control d'equipatge. Decidiu també quant cal esperar i amb quin professional o entitat cal contactar si no dones senyals de vida.
+- **Si la situació et supera**, pregunta si pots retirar la sol·licitud d'entrada i tornar a casa. Informa't de les conseqüències abans de decidir-ho.
+
+#### En situacions de risc molt elevat
+
+*Algunes mesures excepcionals poden despertar sospites o deixar-te sense accés a informació que necessitis.*
+
+- Valora amb una persona de confiança si convé que custodiï una part de la contrasenya. Si la necessites per accedir al dispositiu o al compte, dependràs de poder contactar-hi. Preveu què faràs si no està disponible.
+- Tanca la sessió de tots els comptes importants o, si és viable, deixa els dispositius a casa.
+- Consulta un professional del dret abans de sortir i porta'n les dades de contacte impreses.
+
+---
+
+### 🤐 Viatja a un lloc amb poca protecció de les dades personals o amb censura a Internet
+
+- **Tingues present que l'operador de telefonia pot comunicar a tercers la teva ubicació i altres dades personals** sense demanar-te permís.
+- **Si tens previst utilitzar una VPN, configura-la i prova-la abans del viatge.** Comprova si la normativa local en permet l'ús. Pot ajudar-te a mantenir l'accés a alguns serveis i limitar les dades que veu l'operador, però no et garanteix la connexió ni l'anonimat. Dues opcions de pagament són [Mullvad](https://mullvad.net/) i [IVPN](https://www.ivpn.net/) 💰.
+- **Prepara alternatives per si et quedes sense Internet.**
+  - Per intercanviar missatges per Bluetooth amb persones properes, pots provar [Bridgefy](https://bridgefy.me/). Obre l'aplicació amb connexió a Internet per configurar el compte i prova-la amb les altres persones abans de sortir. Evita compartir-hi informació sensible.
+  - Per orientar-te sense connexió, descarrega amb antelació els mapes de la destinació a [Organic Maps](https://organicmaps.app/). Comprova que els pots consultar en mode d'avió.
+- **Torna a valorar quines plataformes et convé utilitzar.** Consulta els informes de transparència per saber quantes sol·licituds d'informació reben de les autoritats i en quins casos faciliten dades.
+  - [Google — Sol·licituds d'informació sobre usuaris](https://transparencyreport.google.com/user-data/overview)
+  - [Facebook — Sol·licituds governamentals de dades d'usuaris](https://transparency.facebook.com/)
+  - [X (Twitter) — Sol·licituds d'informació](https://transparency.twitter.com/en/reports/information-requests.html)
+  - [Apple — Informe de transparència](https://www.apple.com/legal/transparency/)
+- Esbrina on té la seu l'empresa i si té oficines al país o a la regió. Això pot influir en les obligacions que té davant les autoritats locals. Revisa també la política de privadesa del servei.
+
+---
+
+### 💻 Organitza un esdeveniment públic en línia
+
+- **Parla com si fossis en un espai públic** i demana als assistents que facin el mateix. Algú podria enregistrar la sessió. Segons la plataforma i la configuració, el proveïdor també pot tenir accés a l'àudio, al vídeo i a les metadades de la reunió.
+- **Limita els permisos del públic.** En la majoria d'actes a Zoom, per exemple, només cal que puguin compartir la pantalla les persones que hi intervenen.
+- **Controla la difusió de l'enllaç.** Pots demanar inscripció prèvia i enviar les dades d'accés només a les persones inscrites. Si la reunió té contrasenya, evita publicar-la al costat de l'enllaç.
+- **Prepara un pla de moderació abans de l'acte.**
+  - Assigna a cada persona que t'ajudi el rol que necessiti dins de la plataforma, com ara coorganitzador, editor o moderador.
+  - Feu una prova per comprovar qui pot filtrar comentaris, silenciar micròfons, bloquejar participants o impedir que tornin a entrar.
+  - Acordeu què fareu si algú interromp l'acte de manera deliberada. Per exemple, una persona pot aturar la compartició de pantalla, una altra pot gestionar l'expulsió i una tercera pot informar el públic mentre es reprèn la sessió.
+
+---
+
+### 🥴 Assetjament en línia i divulgació malintencionada de dades personals (*doxxing*)
+
+Quan algú publica sense permís dades personals com l'adreça de casa o el telèfon amb la intenció d'intimidar-te o exposar-te a altres agressions, parlem de *doxxing*. El risc depèn de les dades divulgades, de qui t'assetja, de la teva activitat i de les teves circumstàncies.
+
+Les recomanacions següents són orientatives. Busca també el suport d'algú de la teva comunitat i recursos que s'ajustin al teu cas. **Si hi ha perill immediat, posa't en un lloc segur i demana ajuda als serveis d'emergència.**
+
+#### Crea una xarxa de suport
+
+##### Demana ajuda a una persona de confiança
+
+No cal que ho afrontis en solitari. Pots demanar diferents tipus d'ajuda segons el que necessitis en cada moment.
+
+- **Per començar**, demana a algú que t'escolti i t'ajudi a valorar la gravetat de les amenaces.
+- **Si et va bé tenir companyia**, demana-li que sigui amb tu quan revisis els fets, recullis proves, denunciïs els abusos o bloquegis els comptes.
+- **Si llegir els missatges et desborda**, demana-li que els revisi amb tu o que te'n faci un resum. Acordeu què et cal saber de seguida i què pot esperar. Evita compartir contrasenyes.
+- **Per repartir la feina**, podeu crear un xat privat amb dues o tres persones més. Acordeu qui s'encarrega de cada tasca i quina informació es pot compartir.
+
+Pots llegir la resta de recomanacions amb aquesta persona o passar-les-hi perquè t'ajudi a triar per on començar.
+
+##### Avisa les persones que també en poden patir les conseqüències
+
+Pensa tant en les amistats i els familiars que voldran saber com estàs com en els companys de feina i altres persones del teu entorn que podrien rebre missatges o trucades. Potser et poden ajudar en alguna tasca concreta.
+
+Si la situació empitjora, prepareu una resposta breu per si algú desconegut o algun mitjà de comunicació s'hi posa en contacte. Busca també algú proper amb experiència en situacions de crisi que et pugui donar suport presencial.
+
+##### Demana suport a les teves comunitats
+
+- **Recorre als col·lectius en què participes**, tant dins com fora d'Internet. PEN America explica [com mobilitzar les comunitats que et poden donar suport](https://onlineharassmentfieldmanual.pen.org/deploying-supportive-cyber-communities/).
+- Si vols explicar què t'ha passat, a la [plataforma de Right To Be](https://stories.righttobe.org/) pots trobar persones que t'ajudin a documentar o denunciar abusos a les xarxes socials i que et facin arribar missatges de suport. Abans de publicar res, comprova qui ho podrà llegir.
+
+#### Esbrina què ha passat i segueix-ne l'evolució
+
+##### Comprova quina informació teva és pública
+
+- Busca el teu nom, els sobrenoms, els noms d'usuari i l'adreça postal a Google, Bing i altres cercadors. Afegeix `filetype:pdf` a la cerca per localitzar currículums o documents que et podrien haver passat per alt.
+- Fes una cerca inversa amb les fotos que utilitzes més sovint als perfils públics.
+- Cerca el teu nom i els teus àlies a les xarxes que fas servir i a les més populars de la zona on vius.
+- Si vols aprofundir-hi, consulta la [guia d'Access Now per revisar la teva exposició pública](https://guides.accessnow.org/self-doxing.html).
+
+##### Segueix les novetats i conserva les proves
+
+- **Configura alertes** amb el teu nom i els noms d'usuari a [Talkwalker](https://www.talkwalker.com/alerts), [Google Alerts](https://www.google.com/alerts) o [Mention](https://mention.com) 💰.
+- **Fes un seguiment de les pàgines que t'esmenten** i conserva còpies dels canvis rellevants. Pots valorar [ChangeTower](https://changetower.com/) o [Visualping](https://visualping.io/). Abans de donar una adreça a un servei extern, comprova que no sigui privada.
+- **Registra cada incident** amb la data, l'hora, una descripció, l'URL i una captura de pantalla que mostri el context. Fes servir l'eina que et resulti més còmoda. Si tens moltes captures al mòbil, [Hunchly Mobile](https://hunch.ly/mobile) et pot ajudar a ordenar-les i anotar-les. Conserva els originals sense modificar i limita l'accés a les còpies.
+- **Si et planteges emprendre accions legals**, demana assessorament sobre com conservar les proves. [Page Vault](https://www.page-vault.com) ofereix un servei de pagament per capturar pàgines web. Consulta si en el teu cas convé adreçar a la plataforma una [sol·licitud de conservació de proves](https://onlinesos.org/blog/evidence-preservation-i-e-litigation-hold-request).
+
+#### Decideix com vols actuar
+
+##### Opcions davant de qui t'assetja
+
+Pots combinar diverses mesures i canviar d'estratègia a mesura que evolucioni la situació.
+
+- **No respondre.** De vegades, qui busca una reacció perd l'interès si no l'obté. Pots conservar les proves sense establir contacte.
+- **Rebaixar la tensió.** Si et sents segur i creus que pot ajudar, una resposta breu i serena pot evitar que el conflicte vagi a més. No tens cap obligació de respondre.
+- **Silenciar el compte.** Deixaràs de trobar-te'n les publicacions sense voler. Si necessites saber què diu, pots demanar a algú que ho revisi per tu.
+- **Bloquejar el compte.** Pot limitar els missatges i l'accés a les teves publicacions, segons la plataforma. L'altra persona se'n pot adonar i reaccionar-hi.
+- **Fer-ho públic.** Pot mobilitzar suport, però també pot donar més difusió a les dades exposades i intensificar l'assetjament. Valora els riscos abans de publicar res.
+- **Denunciar els fets.** Pots demanar a la plataforma que revisi el contingut o suspengui el compte. Valora també si convé denunciar-ho a la policia.
+- **Buscar assistència jurídica.** Informa't de les opcions que tens al lloc on vius, dels terminis i del cost que poden comportar.
+
+Si decideixes respondre, consulta les [pautes de PEN America per fer-ho amb seguretat](https://onlineharassmentfieldmanual.pen.org/guidelines-for-safely-practicing-counterspeech/).
+
+##### Gestiona les trucades no desitjades
+
+Potser encara no vols bloquejar un número o potser qui et truca canvia de número sovint. Tria l'opció que et convingui i pensa si també et podria fer perdre trucades importants.
+
+- **Silencia un número concret.**
+  - **Android:** obre el contacte a *Telèfon* o *Contactes*. Si el dispositiu ho permet, tria un to silenciós o activa l'opció d'enviar les trucades directament a la bústia de veu.
+  - **iPhone:** configura un mode de concentració per silenciar aquest contacte. Pots seguir les [instruccions de Tom's Guide](https://www.tomsguide.com/how-to/how-to-silence-a-specific-contact-on-your-iphone).
+- **Filtra les trucades desconegudes.**
+  - **iPhone:** a `Configuració → Aplicacions → Telèfon`, busca l'opció de silenciar les trucades de números desconeguts.
+  - **Android:** a l'[aplicació Telèfon de Google](https://support.google.com/phoneapp/answer/6325463), ves a `Configuració → Números bloquejats` i activa l'opció de números desconeguts. Bloqueja els números privats o sense identificar. Els números visibles que no tens a l'agenda encara et poden trucar.
+- **Si et truquen amb el número ocult**, serveis com [TrapCall](https://www.trapcall.com/) ofereixen opcions per identificar algunes trucades. Abans de contractar-los, revisa la compatibilitat amb el país i l'operador, el cost i les dades a què tindran accés.
+
+##### Si decideixes denunciar els fets
+
+- **A les xarxes socials**, conserva les proves i denuncia el contingut pels canals de la plataforma. Si altres persones han presenciat els fets, poden aportar el seu testimoni. Si hi ha una infracció de drets d'autor, qui en tingui els drets o la seva representació pot presentar la reclamació corresponent.
+  - [Facebook](https://www.facebook.com/help/www/181495968648557)
+  - [Instagram](https://help.instagram.com/192435014247952)
+  - [X (Twitter)](https://help.twitter.com/en/forms/safety-and-sensitive-content)
+  - [Snapchat](https://support.snapchat.com/en-US/a/report-abuse-in-app)
+- **Si el contingut és en un lloc web**, comunica els fets al proveïdor d'allotjament i al registrador del domini. La [consulta de dades de registre de l'ICANN](https://lookup.icann.org/) et pot ajudar a identificar el registrador.
+- **Si contactes amb la policia**, explica la cronologia i el context. Potser hauràs d'aclarir com funciona la plataforma. Si tens motius per pensar que algú podria fer un avís d'emergència fals perquè la policia es presenti a casa teva (*swatting*), comunica prèviament aquesta preocupació i aporta les amenaces que hagis rebut.
+
+##### Retira informació personal d'Internet
+
+Revisa les dades que continuen exposades i demana que se'n retirin les que et puguin posar en risc. Consulta l'escenari següent, *Elimina informació personal teva d'Internet*.
+
+#### Eines de les xarxes socials que et poden ajudar
+
+Els noms dels menús poden variar segons la versió de l'aplicació, l'idioma i el dispositiu.
+
+##### Facebook
+
+Revisa qui pot veure el perfil i les publicacions i qui hi pot fer comentaris.
+
+- A Messenger, consulta les [opcions per ignorar o restringir missatges](https://www.facebook.com/help/messenger-app/1245152242249842) si vols apartar una conversa de la safata d'entrada i deixar de rebre'n notificacions.
+- A la [comprovació de privadesa](https://www.facebook.com/privacy/checkup), l'apartat sobre qui pot veure el que comparteixes et guia per les opcions de visibilitat del perfil i les publicacions.
+
+##### Instagram
+
+- **[Restringeix un compte](https://help.instagram.com/2638385956221960/)** perquè no pugui veure si estàs en línia ni si has llegit els missatges. També podràs decidir si fas visibles els seus comentaris als altres.
+- **[Amaga les històries](https://help.instagram.com/1177797265575168/)** a comptes concrets.
+- **[Paraules ocultes](https://help.instagram.com/700284123459336)** permet filtrar comentaris i sol·licituds de missatges amb expressions ofensives. Pots afegir-hi una llista pròpia de paraules.
+- **[Limita les interaccions](https://help.instagram.com/4106887762741654)** de qui t'ha començat a seguir fa poc i de qui no et segueix.
+
+##### Bluesky
+
+A Bluesky pots triar qui pot respondre a les publicacions o citar-les. També pots utilitzar llistes de moderació i serveis d'etiquetatge de la comunitat.
+
+- **Insígnies i avisos.** Les insígnies són textos breus que apareixen damunt d'una publicació o al peu d'un perfil. Els avisos tapen el contingut i t'indiquen què hi trobaràs abans que decideixis si el vols veure.
+- **Serveis d'etiquetatge.** Si t'hi subscrius, pots decidir què fer amb cada etiqueta, com ara la d'insults. Pots amagar la publicació, mostrar una insígnia, rebre un avís abans de veure-la o desactivar l'etiqueta. Consulta aquesta [selecció de serveis d'etiquetatge](https://www.bluesky-labelers.io/).
+- **Llistes de moderació.** A `Configuració → Moderació → Llistes de moderació` pots crear llistes de comptes. Si et subscrius a una llista, pots silenciar o bloquejar tots els comptes que hi figuren. Revisa qui la gestiona.
+- **Interaccions.** Quan redactis una publicació, toca l'opció que indica qui hi pot interactuar. Decideix si permets que la citin i si poden respondre-hi les persones que esmentes, les que segueixes o ningú.
+
+**Tingues present que els bloquejos a Bluesky són públics.** A través de l'API es pot consultar quins comptes has bloquejat.
+
+##### Mastodon
+
+Mastodon és una xarxa de servidors federats. Cada servidor té les seves normes i el seu equip de moderació.
+
+- **Visibilitat de les publicacions.** Pots fer una publicació pública, pública però amb difusió limitada (fora de les cerques i dels espais de descoberta) o visible només per als teus seguidors.
+- **Privadesa del perfil.** Al web, busca `Preferències → Perfil públic → Privadesa i abast`. Revisa si vols aparèixer en cerques o recomanacions, aprovar les sol·licituds de seguiment i mostrar a qui segueixes i qui et segueix.
+- **Bloqueig de servidors.** Pots bloquejar tots els comptes d'un altre servidor. L'equip administrador del teu servidor també pot aplicar restriccions a tot un domini que afectaran la comunitat sencera.
+
+##### X (Twitter)
+
+Si les eines de moderació disponibles no et permeten controlar l'assetjament, valora protegir les publicacions i fer una pausa a la plataforma.
+
+- **Comprova en quines llistes t'han inclòs.** A `Llistes → ···`, busca les llistes de què formes part. Si alguna et sembla sospitosa, obre el menú dels tres punts per denunciar-la. Bloquejar qui l'ha creada et pot servir per sortir-ne.
+- **Decideix qui et pot respondre.** En redactar la publicació, toca `Tothom pot respondre` i limita les respostes a les persones que segueixes o només a les que esmentes.
+
+##### TikTok
+
+- **[Filtra els comentaris](https://support.tiktok.com/en/using-tiktok/messaging-and-notifications/comments#3)** amb paraules clau pròpies o amb els filtres de contingut ofensiu i brossa. També pots fer que els comentaris quedin pendents d'aprovació.
+- **[Afegeix moderadors a les emissions en directe](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/moderating-on-tiktok-live)** perquè t'ajudin a gestionar els comentaris i bloquejar espectadors.
+- **[Elimina seguidors](https://support.tiktok.com/en/using-tiktok/followers-and-following/removing-followers)** del compte. No rebran cap notificació de l'eliminació.
+
+##### Discord
+
+A Discord pots coincidir en un mateix servidor amb una persona que has bloquejat. Tingues-ho present a l'hora d'escriure en canals compartits.
+
+- **Quan bloqueges algú**, limites els missatges directes, les trucades i les mencions que en reps. Els seus missatges als canals compartits queden ocults per a tu, però aquella persona encara pot veure el que hi escrius. Evita confiar en l'indicador de connexió per saber què pot veure del teu estat.
+- A la [configuració de privadesa](https://support.discord.com/hc/en-us/articles/217916488-Blocking-Privacy-Settings-) pots decidir si els membres dels teus servidors et poden enviar missatges directes i qui et pot fer sol·licituds d'amistat.
+
+##### Quan et convé silenciar un compte i quan et convé bloquejar-lo?
+
+Si el que vols és deixar de veure les publicacions d'algú, silenciar-lo pot ser suficient. Si també vols restringir el contacte, revisa què permet el bloqueig. En algunes plataformes l'altra persona se'n pot adonar fàcilment. Consulta la [guia de Consumer Reports](https://www.consumerreports.org/digital-security/can-people-tell-when-blocked-texting-social-messaging-apps-a9942470743/) per saber què veu en cada cas.
+
+#### Cuida't
+
+- Si aquests dies et costa seguir el ritme habitual de feina, dona't marge.
+- Demana a algú que comparteixi un àpat amb tu, t'acompanyi a fer una pausa o tingui cura dels teus animals uns dies.
+- Intenta mantenir els hàbits bàsics, com menjar i dutxar-te amb regularitat.
+- Mou-te una mica, encara que només sigui per passejar o fer estiraments. Tria una activitat que t'agradi i et doni una mica de calma.
+- Prepara una capsa amb coses que et reconfortin pel tacte, el gust, la vista o el so.
+- Si et resulta dolorós parlar del que ha passat, pots posar un nom en clau a l'incident per referir-t'hi sense haver de reviure'n els detalls.
+- **Recorda que no és culpa teva.** Res no justifica l'assetjament.
+
+#### Si difonen imatges íntimes o manipulacions digitals (*deepfakes*) sense consentiment
+
+- **Busca orientació especialitzada al lloc on vius.** Et poden ajudar termes com *difusió no consentida d'imatges íntimes*, *violència sexual digital* o *imatges íntimes manipulades*. A Espanya, si s'han publicat continguts sexuals o violents que posen greument en risc les persones afectades, consulta el [Canal Prioritari de l'Agència Espanyola de Protecció de Dades](https://www.aepd.es/canalprioritario).
+- **Si ja tenies 18 anys quan es van fer les imatges**, [StopNCII.org](https://stopncii.org/) permet generar al dispositiu una empremta digital (*hash*) de la foto o del vídeo. El servei rep l'empremta i el fitxer queda al dispositiu. Les plataformes participants poden detectar coincidències i actuar segons les seves normes. Això no garanteix la retirada de totes les còpies d'Internet.
+- **Si tenies menys de 18 anys quan es van fer les imatges**, encara que ara siguis major d'edat, consulta [Take It Down](https://takeitdown.ncmec.org/es/). Utilitza només fitxers que ja tinguis al dispositiu. No descarreguis ni demanis que t'enviïn cap imatge per fer servir el servei.
+- Si et planteges utilitzar un cercador facial com [Alecto AI](https://alectoai.com) per localitzar usos indeguts de la teva imatge, revisa abans quines dades biomètriques et demana, quant de temps les conserva i com en pots sol·licitar la supressió.
+- Si vols compartir la teva experiència, consulta [My Image My Choice Storyplace](https://myimagemychoice.storyplace.com/).
+- Per trobar ajuda a prop teu, consulta els [recursos internacionals d'eSafety](https://www.esafety.gov.au/key-topics/image-based-abuse/getting-help-outside-australia), el [directori de Chayn](https://www.chayn.co/global-directory) o els [serveis d'ajuda de la Coalition Against Stalkerware](https://stopstalkerware.org/resources/).
+- Bloom ofereix un [curs sobre com afrontar els abusos mitjançant imatges i recuperar-se'n](https://bloom.chayn.co/courses/image-based-abuse-and-rebuilding-ourselves).
+
+#### Recomanacions per a periodistes i personal investigador
+
+- **Prepara't abans d'una publicació que pugui tenir ressò.** Valora fer privats els perfils o desactivar-los temporalment durant les 48 hores al voltant de la publicació.
+- **Decideix quan i com vols parlar de la situació.** Explicar cada novetat en directe pot amplificar l'assetjament. Dona't temps abans de prendre decisions laborals importants i tria amb cura a quins mitjans respons.
+  - Si cal, prepara una resposta escrita amb l'ajuda de persones amb experiència en relacions amb els mitjans.
+- **Si l'assetjament persisteix**, pots demanar a la teva comunitat professional que publiqui articles o missatges que expliquin i contextualitzin la teva feina.
+- **No ets responsable de l'assetjament.** Si algú de la feina et considera un problema pel fet de patir-lo, recorda que et mereixes suport.
+- Llegeix la [conversa de Lyz Lenz amb Talia Lavin](https://lyz.substack.com/p/when-the-mob-comes) sobre les seves experiències.
+- Comparteix aquests recursos amb la redacció:
+  - Media Manipulation Casebook — [Consells per donar suport a periodistes que pateixen assetjament en línia](https://mediamanipulation.org/research/tips-newsrooms-support-journalists-targeted-online-harassment/).
+  - Ontheline Newsrooms — [Mesures per fer front a l'assetjament en línia a les redaccions](https://newsrooms-ontheline.ipi.media/).
+
+#### Altres recursos
+
+- PEN America — [Manual per fer front a l'assetjament en línia](https://onlineharassmentfieldmanual.pen.org/).
+- Games and Online Harassment Hotline — [Guia de seguretat digital](https://gameshotline.org/online-free-safety-guide/).
+
+---
+
