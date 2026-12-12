@@ -1530,3 +1530,90 @@ Consulta la [guia de Microsoft sobre el programari de segrest](https://support.m
 
 ---
 
+## 🎁 Eines i consells addicionals per a persones amb coneixements tècnics
+
+Durant la preparació d'aquesta guia hem trobat altres eines i recomanacions que tenen força acceptació entre els professionals de la ciberseguretat. Les hem aplegat aquí perquè algunes requereixen més temps d'aprenentatge i d'altres responen a necessitats molt concretes.
+
+### Eines i consells per reforçar al màxim la seguretat
+
+- **Escriu i pren notes amb aplicacions que ofereixin xifratge d'extrem a extrem.** Com a alternatives a Google Docs o Microsoft Office, tens [CryptPad](https://cryptpad.fr) i [Standard Notes](https://standardnotes.org/). Totes dues són de codi obert i tenen opcions gratuïtes.
+- **Comparteix fitxers a través de la xarxa Tor** amb [OnionShare](https://onionshare.org/). Si vols preservar l'anonimat, revisa també el contingut i les metadades dels fitxers abans d'enviar-los.
+- **Si només necessites rebre un correu puntual**, pots utilitzar una adreça temporal de [Maildrop](https://maildrop.cc/). La bústia és pública. No hi rebis informació confidencial, codis d'accés ni enllaços per recuperar comptes.
+- **Crea una còpia més segura d'un PDF sospitós** amb [Dangerzone](https://dangerzone.rocks). L'eina converteix les pàgines en imatges en un entorn aïllat i en genera un PDF nou. Obre la còpia convertida. A GNU/Linux, consulta les [distribucions i versions compatibles](https://docs.dangerzone.rocks/latest/reference/supported-platforms/), entre les quals hi ha Debian, Fedora i Ubuntu.
+- **A Windows, revisa la configuració de la vista protegida** si obres sovint documents amb [Microsoft Office](https://support.microsoft.com/en-us/office/what-is-protected-view-d6f09ac7-e6b9-4495-8e43-2bbcdbcb6653) o [Adobe Acrobat](https://helpx.adobe.com/acrobat/using/protected-view-feature-pdfs-windows.html). Evita desactivar les proteccions de manera general per obrir un sol fitxer.
+- **Prova una segona aplicació de missatgeria amb xifratge d'extrem a extrem.** Si el servei habitual falla, et serà útil haver acordat una alternativa amb els teus contactes. Consulta la [comparativa d'aplicacions de missatgeria segura de Mark Williams](https://www.securemessagingapps.com/).
+- **Envia correus amb xifratge d'extrem a extrem** amb [Proton Mail](https://protonmail.com/) o [Tuta Mail](https://tutanota.com/). Si el destinatari utilitza un altre servei, comprova quins passos addicionals calen per xifrar el missatge.
+- **Tria un servei de videotrucades amb xifratge d'extrem a extrem** amb l'ajuda de la [guia de la Freedom of the Press Foundation](https://freedom.press/training/blog/videoconferencing-tools/).
+- **Comparteix un missatge protegit amb contrasenya i accessible una sola vegada** amb [Onetime Secret](https://onetimesecret.com/). Recorda que qui el llegeixi en pot conservar una còpia.
+- **Activa els avisos de [Have I Been Pwned](https://haveibeenpwned.com/)** per saber si la teva adreça electrònica apareix en alguna de les filtracions de dades que recull el servei.
+- **Consulta quins dispositius Bluetooth de baix consum emeten senyals a prop teu** amb [nRF Connect](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-mobile). Hi poden aparèixer localitzadors com els AirTags. Si sospites que algú et segueix, revisa també l'apartat sobre programari d'assetjament i espionatge.
+- **Reforça la protecció dels comptes.**
+  - El [programa de protecció avançada de Google](https://landing.google.com/advancedprotection/) requereix claus d'accés o claus de seguretat, reforça les comprovacions de les baixades i limita l'accés de les aplicacions de tercers a les dades del compte.
+  - La [protecció avançada de dades de l'iCloud](https://support.apple.com/guide/security/sec973254c5f/web) amplia el xifratge d'extrem a extrem a més categories de dades. El correu, els contactes i els calendaris de l'iCloud en queden fora.
+  - [Proton Sentinel](https://proton.me/support/proton-sentinel) 💰 ofereix registres més detallats dels esdeveniments de seguretat i assistència especialitzada per als comptes de Proton.
+- **Si vius als Estats Units, valora congelar l'accés al teu historial de crèdit** per dificultar que algú sol·liciti crèdit en nom teu. Pots aixecar la restricció quan et calgui. Consulta la [guia d'IntelTechniques](https://inteltechniques.com/freeze.html).
+
+### Eines i serveis de pagament
+
+- **Utilitza una clau de seguretat USB**, com ara una [YubiKey](https://www.yubico.com/products/), com a segon factor d'autenticació. Si treballes en defensa de la llibertat d'expressió, de premsa o d'Internet, consulta si pots obtenir una clau gratuïta a través de [Yubico for Free Speech](https://www.yubico.com/about/about-us/free-speech-program/).
+- **Configura el [mode de viatge de 1Password](https://support.1password.com/travel-mode/)** per triar quines caixes fortes vols tenir disponibles als dispositius durant el viatge.
+- **Valora una funda de Faraday** per a les targetes intel·ligents, el passaport electrònic o el telèfon. Aquestes fundes estan dissenyades per aïllar el contingut dels senyals de ràdio. Consulta la [guia de Micah Lee](https://micahflee.com/2015/11/some-thoughts-on-faraday-bags-and-operational-security/) sobre com triar-les i quines limitacions tenen.
+- **Si vols desactivar el micròfon del telèfon amb un accessori**, consulta les opcions de [Mic-Lock](https://mic-lock.com/). Comprova que l'accessori sigui compatible amb el teu model i verifica quin micròfon utilitza cada aplicació.
+- **Si necessites més control sobre la seguretat de la xarxa**, valora els encaminadors de [pcWRT](https://www.pcwrt.com/) o [Peplink](https://www.peplink.com/).
+- **Per transportar dades sensibles**, pots utilitzar una memòria USB o una unitat externa amb xifratge per maquinari, com les d'[Apricorn](https://www.apricorn.com/).
+
+### Eines i tècniques que requereixen més aprenentatge
+
+- **Configura un servei DNS especialitzat**, com ara [Quad9](https://www.quad9.net/), per filtrar les consultes a dominis coneguts per distribuir contingut maliciós. A GNU/Linux, si gestiones la xarxa amb *NetworkManager*, revisa els paràmetres DNS d'IPv4 i IPv6 de cada connexió. Comprova també si el navegador utilitza un proveïdor DNS propi.
+- **Prova la missatgeria privada descentralitzada a través de Tor** amb [Ricochet Refresh](https://www.ricochetrefresh.net/).
+- **Si necessites accedir a Facebook des d'una xarxa amb filtres**, consulta la informació sobre el seu [servei onion](https://en.wikipedia.org/wiki/Facebookcorewwwi.onion) i comprova si encara està disponible. Iniciar sessió amb el compte habitual permet que Facebook t'identifiqui.
+- **Tria el sistema operatiu segons el risc que vulguis reduir.**
+  - [Tails](https://tails.net/) és una distribució GNU/Linux basada en Debian que pots iniciar des d'una memòria USB. Està pensada per fer servir Tor i deixar tan poques traces com sigui possible a l'ordinador.
+  - [Qubes OS](https://www.qubes-os.org/) permet separar les activitats en màquines virtuals. Pots tenir, per exemple, un entorn per a la feina i un altre per obrir documents de procedència desconeguda. Comprova els requisits de maquinari abans d'instal·lar-lo.
+- **Reforça la seguretat i la privadesa del telèfon Android.**
+  - [F-Droid](https://f-droid.org) és un catàleg d'aplicacions de programari lliure per a Android. Revisa els permisos i la data de l'última actualització de cada aplicació.
+  - Si et planteges substituir el sistema operatiu, consulta quins models admeten [GrapheneOS](https://grapheneos.org/) i [CalyxOS](https://calyxos.org/) i fins quan rebran actualitzacions de seguretat. Comprova el model exacte, encara que sigui un Google Pixel.
+  - Per a altres telèfons, tampoc no hi ha una versió genèrica d'Android que puguis instal·lar amb garanties en qualsevol model. Utilitza només les instruccions i les imatges oficials del projecte per al teu dispositiu. Abans de començar, fes una còpia de seguretat i comprova com podries restaurar el sistema original.
+- **Si busques dispositius que et permetin controlar millor el maquinari i el programari**, explora les propostes de [PINE64](https://www.pine64.org/) i [Purism](https://puri.sm/). Abans de triar un model, comprova l'estat del suport, les actualitzacions i la compatibilitat amb les aplicacions que necessites.
+
+### Eines i consells per allotjar i administrar un lloc web
+
+- **Llegeix la [guia d'EDRi sobre el desenvolupament i el manteniment ètics de llocs web](https://edri.org/ethical-web-dev/).** Fixa't especialment en les recomanacions de privadesa.
+- **Protegeix el web dels atacs de denegació de servei distribuïda (DDoS) i d'altres amenaces.** Segons l'activitat de la teva organització, pots optar a serveis gratuïts.
+  - [Deflect](https://deflect.ca/) ofereix [protecció gratuïta a entitats sense ànim de lucre que compleixen els requisits](https://deflect.ca/non-profits/).
+  - [Cloudflare](https://www.cloudflare.com/) ofereix el [Project Galileo](https://www.cloudflare.com/galileo/) a organitzacions que treballen en àmbits com les arts, els drets humans, la societat civil, el periodisme o la democràcia.
+  - El [Project Shield de Google](https://projectshield.withgoogle.com) protegeix, entre d'altres, webs de mitjans de comunicació, entitats de drets humans i organitzacions que fan seguiment electoral. Consulta els criteris d'admissió de cada programa.
+- **Si fas servir WordPress**, valora aquestes opcions segons les funcions que ja t'ofereixi el proveïdor d'allotjament.
+  - Per reforçar la seguretat del web, consulta [Wordfence](https://wordpress.org/plugins/wordfence/) i [Sucuri Security](https://wordpress.org/plugins/sucuri-scanner/).
+  - Si l'allotjament no inclou còpies de seguretat, valora [Jetpack VaultPress Backup](https://jetpack.com/upgrade/backup/). L'enllaç de la guia original a [BackupBuddy](https://ithemes.com/backupbuddy/) ara redirigeix a un paquet de complements de Kadence. Comprova que puguis restaurar tant els fitxers com la base de dades.
+  - Si les pàgines públiques no necessiten funcions dinàmiques, [Simply Static](https://simplystatic.com/) et permet generar una versió estàtica del lloc. Prova els formularis, el cercador i altres funcions interactives abans de publicar-la.
+- **Tria una eina d'analítica web que et permeti limitar la recollida de dades**, com ara [Matomo](https://matomo.org/) o [Koko Analytics](https://www.kokoanalytics.com/).
+- **Revisa les pràctiques de privadesa del proveïdor d'allotjament.** Entre les alternatives hi ha [Greenhost](https://greenhost.net/), [Maadix](https://maadix.net/en/) i [1984](https://1984.hosting/).
+- **Publica un fitxer [security.txt](https://securitytxt.org/)** a `/.well-known/security.txt` perquè qui detecti una vulnerabilitat al web sàpiga com comunicar-te-la.
+- **Indica als rastrejadors quines parts del web no vols que visitin.** Pots adaptar la [llista ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) al fitxer `robots.txt` per demanar als rastrejadors de serveis d'intel·ligència artificial que no recullin el contingut. Poden ignorar aquestes instruccions. Si una pàgina és privada, restringeix-ne l'accés amb autenticació i permisos.
+
+---
+
+*🏆 Has arribat al final de la guia! Gràcies per llegir-la amb tanta atenció i per dedicar aquest temps a la teva seguretat digital. Enhorabona!*
+
+---
+
+## 📝 Apèndix
+
+### 🧠 Altres recursos
+
+Per elaborar aquesta guia hem consultat moltes fonts i hem partit de la nostra experiència. Si no hi has trobat ben bé el que buscaves, et recomanem aquests recursos:
+
+- Consumer Reports — [*Security Planner*](https://securityplanner.consumerreports.org/), un planificador de seguretat digital.
+- Electronic Frontier Foundation — [*Surveillance Self-Defense*](https://ssd.eff.org/), una guia d'autodefensa davant la vigilància.
+- Michael Horowitz — [*A Defensive Computing Checklist*](https://defensivecomputingchecklist.com/), una llista de comprovació per protegir els dispositius i les dades.
+
+### 📝 Llicència
+
+Aquesta obra es distribueix sota la llicència [Creative Commons Reconeixement-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
+
+La versió catalana és una traducció i adaptació de [*Zebra Crossing*, de Narwhal Academy](https://github.com/narwhalacademy/zebra-crossing/blob/main/README.md). Inclou indicacions addicionals per a GNU/Linux, aclariments tècnics i referències a recursos d'ajuda de Catalunya, Espanya i la Unió Europea.
+
+### 👋🏾 Agraïments especials
+
+Agraïm especialment la col·laboració de [les persones que han contribuït al projecte a GitHub](https://github.com/narwhalacademy/zebra-crossing/graphs/contributors) i de tots els membres de la comunitat que ens han fet arribar correccions, suggeriments i traduccions.
