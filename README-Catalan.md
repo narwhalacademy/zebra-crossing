@@ -113,27 +113,27 @@ La majoria de dispositius nous avui dia tenen les actualitzacions automàtiques 
         -  **Windows 10:** `Configuració → Actualització i seguretat → Actualització de Windows → Opcions avançades`
         -  **macOS:** Preferències del sistema… → General → Actualització de programari → Actualitza
         -  **GNU/Linux (segons la distribució):**
-	        - **Ubuntu / Debian (i derivades):** Obre l'aplicació _Programari i actualitzacions_ (Software & Updates) → ves a la pestanya _Actualitzacions_. Allà pots configurar que es descarreguin i s'instal·lin automàticament les actualitzacions de seguretat. Des del terminal, pots actualitzar manualment amb: `sudo apt update && sudo apt upgrade`.
-            - **Fedora / Red Hat:** Obre la botiga de _Programari de GNOME_ (GNOME Software) → fes clic al menú d'opcions (tres ratlles) → _Configuració d'actualitzacions_ i activa les actualitzacions automàtiques. Des del terminal, pots actualitzar manualment amb: `sudo dnf upgrade`.
-            - **Arch Linux (i derivades com Manjaro):** En ser distribucions de llançament continu (_rolling release_), s'han d'actualitzar manualment molt sovint des del terminal executant: `sudo pacman -Syu`. També es poden fer servir assistents gràfics com _Pamac_ o _Octopi_ per rebre notificacions d'actualitzacions pendents.
+            - **Ubuntu, Debian i Linux Mint:** Revisa les preferències del gestor d'actualitzacions de la distribució. A Ubuntu, si tens l'aplicació *Programari i actualitzacions*, obre la pestanya *Actualitzacions* i comprova com s'instal·len les actualitzacions de seguretat. Per actualitzar manualment els paquets gestionats amb APT, executa `sudo apt update && sudo apt upgrade`.
+            - **Fedora Workstation:** A *Programari del GNOME*, obre les preferències i revisa les opcions d'actualització automàtica. En sistemes que utilitzen DNF, com Fedora Workstation i Red Hat Enterprise Linux, pots actualitzar els paquets manualment amb `sudo dnf upgrade`.
+            - **Arch Linux i derivades:** Revisa els avisos de la teva distribució i actualitza tot el sistema amb regularitat. A Arch Linux, l'ordre és `sudo pacman -Syu`. A Manjaro també pots fer servir *Pamac*.
 -   **Comprova la configuració d'actualitzacions de la botiga d'aplicacions principal del teu dispositiu:**
     -  **iOS:** `Configuració → App Store → Descàrregues automàtiques: Actualitzacions d'aplicacions`
     -  Android: Obre `la Play Store`, després ves a `Configuració → Actualitzar automàticament les aplicacions`
     -  **macOS:** Obre `l'App Store` i després ves a `Configuració → Actualitzacions automàtiques`
     -  **Windows 10/11:** Obre la `Microsoft Store`, després ves a `Perfil → Configuració → Actualitzacions d'aplicacions`.
-    -  **GNU/Linux (GNOME Software / KDE Discover):** Si utilitzes una botiga d'aplicacions gràfica integrada, obre-la i entra a la seva _Configuració_ (o Preferències). Assegura't d'activar les actualitzacions automàtiques, ja que això també mantindrà al dia els paquets en formats universals com **Flatpak** i **Snap**.
+    -   **GNU/Linux:** Si fas servir *Programari del GNOME* o *Discover* de KDE, comprova quins formats de paquets gestiona la botiga i revisa les preferències d'actualització. Si utilitzes Flatpak, també pots actualitzar les aplicacions manualment amb `flatpak update`. Els paquets Snap s'actualitzen automàticament per defecte mitjançant `snapd`.
 -   **Assegura't que el sistema operatiu del teu dispositiu encara pugui rebre actualitzacions:**
     -   Si han passat més de tres anys des que vas comprar el telèfon o l'ordinador, val la pena comprovar que encara reps actualitzacions.
         -  **Per a telèfons:** busca [el teu dispositiu a endoflife.date](https://endoflife.date/tags/device) i assegura't que encara aparegui com a «compatible».
         -  **Per a macOS:** Esbrina quin sistema operatiu estàs utilitzant. Fes clic al logotip d'Apple a la cantonada superior esquerra i, a continuació, a `Sobre aquest Mac`. Després, assegura't que a [aquesta pàgina d'endoflife.date](https://endoflife.date/macos) encara indiqui «Estat del servei: Sí».
         -  **Per a Windows:** Descobreix quin sistema operatiu estàs utilitzant. `Inici → Configuració → Sistema → Sobre.` A continuació, assegura't que encara rep suport de seguretat a [aquesta pàgina d'endoflife.date](https://endoflife.date/windows).
         -  **Per a GNU/Linux:**
-	        - Primer, esbrina quina distribució i versió exacta utilitzes. Pots fer-ho anant a _Configuració → Sobre el sistema_ o obrint un terminal i escrivint: `cat /etc/os-release`.
+            - Consulta el nom i la versió de la distribució a la informació del sistema o executa `cat /etc/os-release` en un terminal.
             - Busca la teva distribució a [endoflife.date](https://endoflife.date) (per exemple, cerca _Ubuntu_, _Fedora_ o _Debian_).
-            - Recorda que les versions **LTS (Long Term Support)** d'Ubuntu o Debian reben suport de seguretat durant 5 anys o més, mentre que les versions no-LTS d'Ubuntu o les de Fedora tenen un cicle de vida molt més curt (entre 9 i 13 mesos). Assegura't que la teva versió encara està en el període actiu de suport.
+            - Confirma al web de la distribució fins quan rep actualitzacions de seguretat la teva versió. Comprova quins paquets cobreix el suport i si cal activar algun servei addicional. Si utilitzes una distribució de llançament continu (*rolling release*), com Arch Linux o openSUSE Tumbleweed, segueix les instruccions de la distribució per mantenir-la al dia.
     -   Si ja no rep actualitzacions:
         -   Assegura't que has actualitzat a l'últim sistema operatiu que funciona al teu dispositiu. De vegades, una actualització es paralitza per falta d'espai al disc. (Hauràs rebut avisos sobre això si has seguit els passos anteriors.) O, en el cas de Windows, pot ser que hagis de comprar la nova edició.
-        - **En el cas de GNU/Linux:** Si utilitzes una versió que ha arribat al final del seu cicle de vida (EOL de l'anglès End Of Life), només has de fer un canvi de versió (_upgrade_) des del propi gestor d'actualitzacions del sistema o del terminal. En gairebé totes les distribucions de Linux, el pas a una versió superior amb suport de seguretat és completament gratuït i fàcil de fer sense haver d'adquirir cap llicència.
+        -   **GNU/Linux:** Si la teva versió ja no rep actualitzacions de seguretat, fes una còpia de seguretat de les dades i comprova que puguis recuperar-les. Consulta la guia oficial de la distribució per saber si pots passar directament a una versió amb suport o si cal fer passos intermedis o reinstal·lar el sistema.
         -   **Comença a investigar quin dispositiu vols adquirir.** Si el maquinari ja no és compatible amb sistemes operatius moderns i segurs, de moment, segueix la resta d'aquesta llista de comprovació per actualitzar tot el programari que falti i comença a planificar la substitució del dispositiu per un de més segur.
 
 ---
@@ -250,18 +250,18 @@ Esbrina si el teu compte admet codis de recuperació fent una cerca a Internet d
 -   **Activa el tallafoc del teu ordinador:**
     -   macOS: `Preferències del sistema → Seguretat i privadesa → Tallafocs`.
     -   Windows 10/11: `Inici → Configuració → Actualització i seguretat → Seguretat de Windows → Tallafocs i protecció de xarxa → Tallafocs de Microsoft Defender: Activat`
-    -   **GNU/Linux (segons la distribució):**
-	    - **Ubuntu / Debian (i derivades):** Obre el terminal i executa `sudo ufw enable` (o utilitza l'eina gràfica `gufw`).  
-		- **Fedora / Red Hat:** Obre el terminal i executa `sudo systemctl enable --now firewalld`.
-	    - **Arch Linux (i derivades com EndeavourOS o Manjaro):** Activa el tallafocs de la teva elecció (p. ex., `sudo systemctl enable --now ufw` o `firewalld`).
+    -   **GNU/Linux:** Comprova primer quin tallafoc tens instal·lat. Si administres l'ordinador a distància, assegura't que les regles permetin la teva connexió abans d'activar-lo.
+        - **Ubuntu, Debian i Linux Mint:** Si tens instal·lat UFW, comprova'n l'estat amb `sudo ufw status`. Si està inactiu, pots activar-lo amb `sudo ufw enable` i tornar-ne a comprovar l'estat.
+        - **Fedora, Red Hat Enterprise Linux i openSUSE:** Si utilitzes *firewalld*, comprova si està actiu amb `sudo firewall-cmd --state`. Si està instal·lat però inactiu i el sistema utilitza *systemd*, pots activar-lo amb `sudo systemctl enable --now firewalld`.
+        - **Arch Linux i derivades:** Si encara no tens cap tallafoc configurat, consulta la documentació de la distribució per instal·lar i configurar UFW o *firewalld*. Tria una sola eina per gestionar les regles.
 -   **Desactiva l'accés remot del teu ordinador:**
     -   macOS: `Preferències del sistema → Compartició → Inici de sessió remot, Gestió remota`.
     -   Windows 10/11: `Configuració → Sistema → Escriptori remot → Escriptori remot: Desactivat`.
-    -   **GNU/Linux (totes les distribucions):** Assegura't que el servei SSH està desactivat executant al terminal `sudo systemctl stop sshd` i `sudo systemctl disable sshd` (o desactiva la "Compartició de pantalla" / "Escriptori remot" des de l'apartat de Configuració del teu entorn d'escriptori, com GNOME o KDE).
+    -   **GNU/Linux:** Revisa per separat l'escriptori remot i l'accés per SSH. A la configuració del GNOME o del KDE, desactiva la compartició de pantalla i l'escriptori remot si no els necessites. Si tens instal·lat un servidor OpenSSH i no el fas servir, consulta com desactivar-lo a la teva distribució. En sistemes amb *systemd*, el servei es pot dir `ssh.service` o `sshd.service`. Comprova també si `ssh.socket` pot activar-lo quan arriba una connexió. **Si hi accedeixes per SSH, assegura't de tenir una altra via d'accés abans de desactivar-lo.**
 -   **Configura un programari antivirus bàsic al teu ordinador:**
     -   macOS: No cal res.
     -   Windows 10/11: `Inici → Configuració → Actualització i seguretat → Seguretat de Windows → Protecció contra virus i amenaces`
-	-  **GNU/Linux (totes les distribucions):** Per defecte no sol ser necessari un antivirus actiu, però per a escanejos puntuals pots instal·lar **ClamAV** (i la seva interfície gràfica `clamtk`) des del gestor de programari de la teva distribució. Es recomana sobretot si comparteixes fitxers sovint amb sistemes Windows.
+    -   **GNU/Linux:** Si vols analitzar fitxers puntualment, per exemple abans de compartir-los amb persones que utilitzen Windows, pots instal·lar **ClamAV** des del gestor de paquets de la distribució.
 -   **Si utilitzes Microsoft Office: desactiva les macros.** Les macros són fragments petits de codi que automatitzen accions que poden ser explotades per atacants. Tot i això, de vegades poden ser útils, per això recomanem l'opció `Desactiva totes les macros amb notificació`, que et permet executar manualment macros de fonts de confiança.
     -   Instruccions per a:
         -   [macOS](https://support.microsoft.com/en-us/office/enable-or-disable-macros-in-office-for-mac-c2494c99-a637-4ce6-9b82-e02cbb85cb96)
@@ -286,7 +286,7 @@ _Recorda, el xifratge només és totalment eficaç quan el dispositiu està apag
     -   Instruccions per a:
         - [macOS](https://support.apple.com/en-us/HT204837).
         - [Microsoft Windows](https://support.microsoft.com/en-us/windows/device-encryption-in-windows-10-ad5dcf4b-dbe0-2331-228f-7925c2a3012d) (utilitza [BitLocker](https://docs.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview) si està disponible).
-        -  **GNU/Linux (totes les distribucions):** S'ha de seleccionar l'opció de xifratge de disc (**LUKS**) durant el procés d'instal·lació del sistema operatiu (marcant la casella "Xifra el disc" o "Encrypt system"). Post-instal·lació és un procés complex.
+        -   **GNU/Linux:** En moltes distribucions pots activar el xifratge amb **LUKS** durant la instal·lació. Comprova quines particions es xifraran i desa la frase de desbloqueig en un lloc segur. Si ja tens el sistema instal·lat, fes una còpia de seguretat abans de modificar les particions i consulta la documentació de la distribució.
 -   **Xifra l'emmagatzematge del telèfon.**
     -   iOS: Xifra automàticament.
     -   Android: Gairebé sempre xifra automàticament. Verifica-ho anant a `Configuració → Seguretat → Xifratge`.
@@ -294,7 +294,7 @@ _Recorda, el xifratge només és totalment eficaç quan el dispositiu està apag
     -   Instruccions per a:
         - [macOS (si utilitzes Time Machine)](https://support.apple.com/en-ca/guide/mac-help/mh21241/mac)
         - [Microsoft Windows](https://web.archive.org/web/20250123165604/https://techjury.net/blog/how-to-encrypt-your-hard-drive/)
-        - **GNU/Linux (totes les distribucions):** Pots fer servir l'eina gràfica de Discs (Gnome Disks) per formatar la unitat externa triant l'opció **"Ext4 protegit amb contrasenya (LUKS)"**, o utilitzar programari multiplataforma com **[VeraCrypt](https://veracrypt.io/en/Home.html)**.
+        -   **GNU/Linux:** **Formatar una partició n'esborra totes les dades.** Abans de continuar, copia els fitxers en una altra unitat, comprova que els pots recuperar i verifica que has seleccionat la partició correcta. Amb l'aplicació *Discs* del GNOME, pots formatar la partició de la unitat externa amb ext4 i protegir-la amb una contrasenya mitjançant LUKS. Si necessites compatibilitat amb altres sistemes operatius, també pots valorar [VeraCrypt](https://veracrypt.io/en/Home.html).
 
 ### 🗓️ Atura les invitacions malicioses al calendari
 
