@@ -1,32 +1,32 @@
-# 🦓 Pas de zebra: una llista de comprovació de seguretat digital fàcil d'utilitzar
+# 🦓 Pas de zebra: una guia pràctica de seguretat digital
 
 ## 🎯 Comença aquí!
 
-### 🤔 Llegeix aquesta guia si tu
+### 🤔 Aquesta guia et pot ser útil si…
 
--   Utilitzes internet diàriament — per a la feina, les xarxes socials i les transaccions financeres.
--   Vols garantir proactivament la teva seguretat i privadesa digitals, però no et trobes en perill imminent. (Si és el teu cas, contacta amb algú de la teva comunitat per a una consulta individual.)
--   Et sents còmode amb la tecnologia — confies en la teva capacitat per canviar la configuració de l'ordinador o del telèfon intel·ligent.
+-   Fas servir Internet cada dia per treballar, participar en xarxes socials o fer operacions bancàries.
+-   Vols millorar la teva seguretat i privadesa digitals i no et trobes en perill imminent. Si corres perill ara mateix, demana assessorament personalitzat a algú de confiança de la teva comunitat.
+-   Et sents prou còmode amb la tecnologia per canviar la configuració de l'ordinador o del mòbil.
 
 ### 🗺 D'on prové aquesta guia
 
--   Aquesta guia es basa en la nostra experiència ajudant particulars i grups a millorar les seves pràctiques de seguretat digital, i en el que hem après vivint i treballant al Canadà, els EUA, Alemanya i Hong Kong.
--   Sempre que ha estat possible, hem triat aplicacions i eines accessibles i fàcils d'utilitzar en lloc d'altres que, tot i ser tècnicament sofisticades, són difícils d'utilitzar. La nostra decisió es basa en l'observació que les persones es tornen més maldestres en situacions d'estrès, per la qual cosa és important mantenir els procediments tan senzills com sigui possible.
+-   Hem elaborat aquesta guia a partir del que hem après ajudant persones i col·lectius a millorar la seva seguretat digital i de la nostra experiència de viure i treballar al Canadà, als Estats Units, a Alemanya i a Hong Kong.
+-   Sempre que hem pogut, hem triat eines accessibles i fàcils de fer servir. En situacions d'estrès és més fàcil equivocar-se, per això procurem que els passos siguin tan senzills com sigui possible.
 
 ### 🌱 Com utilitzar aquesta guia
 
--   **Comença pel Nivell 1 i puja de nivell!** Les recomanacions estan ordenades per nivells de dificultat creixent.
+-   **Comença pel nivell 1 i avança al teu ritme.** Les recomanacions estan ordenades de menys a més dificultat.
 -   **El nivell 1 recull les nocions bàsiques.** L'hauries de poder completar en mitja hora. Probablement ja coneixes moltes de les recomanacions, però mai no està de més comprovar-ho.
--   **El nivell 2 aprofundeix més en la configuració del dispositiu/aplicació.** Aquesta secció trigarà d'1 a 2 hores, en funció de quants comptes i dispositius utilitzis habitualment.
--   **Com a mínim, fes tot el dels nivells 1 i 2.** Això et protegirà dels atacs més habituals.
--   **Entre el nivell 2 i el 3 hi ha una pausa de lectura** sobre com desenvolupar millors hàbits i reflexos de seguretat digital.
--   **El nivell 3 t'ajudarà a afinar la teva privadesa en línia** i**a** reduir dràsticament la quantitat d'informació personal que comparteixes gratuïtament. Aquesta secció també trigarà d'1 a 2 hores.
--   **El nivell 4 potencia la teva pràctica de seguretat digital amb les últimes eines i consells.** Algunes parts poden requerir que surtis de la teva zona de confort i d'altres que gastis diners en coses. La major part només hauria de trigar mitja hora a completar-se.
--   **Els escenaris que es comparteixen després del Nivell 4 són per a situacions de més risc.** Repassa'ls per veure si se t'hi aplica algun. (Com que el risc és més alt, es dona per fet que has fet tot el que s'explica als Nivells 1–4.)
+-   **Al nivell 2 revisaràs la configuració dels dispositius i les aplicacions.** Calcula entre una i dues hores, segons quants comptes i dispositius facis servir habitualment.
+-   **Completa, com a mínim, els nivells 1 i 2.** Així reduiràs el risc de patir els atacs més habituals.
+-   **Entre els nivells 2 i 3 et proposem una pausa** per repassar els hàbits de seguretat digital del dia a dia.
+-   **El nivell 3 t'ajudarà a millorar la privadesa en línia** i a reduir considerablement la quantitat d'informació personal que comparteixes sense necessitat. Calcula entre una i dues hores més.
+-   **Al nivell 4 trobaràs més eines i consells per reforçar la seguretat digital.** Algunes propostes et poden resultar poc familiars i d'altres tenen un cost. En mitja hora hauries de poder completar la major part de l'apartat.
+-   **Després del nivell 4 trobaràs escenaris de risc més elevat.** Mira si algun s'ajusta a la teva situació. Les recomanacions d'aquests apartats parteixen de la base que ja has completat els quatre nivells.
 -   **Aquesta guia és un document viu.** Pots proposar-hi canvis amb una *pull request* o crear-ne una versió pròpia amb un *fork* [a GitHub](https://github.com/narwhalacademy/zebra-crossing).
 
 ### 🗣 Llegeix aquesta guia en altres idiomes
-- [English (Anglès)](https://zebracrossing.narwhalacademy.org/index-Deutsch.php)
+-   [English (anglès)](https://github.com/narwhalacademy/zebra-crossing/blob/main/README.md)
 -   [Deutsch (alemany)](https://github.com/narwhalacademy/zebra-crossing/blob/main/README-Deutsch.md)
 -   [العربية (àrab)](https://github.com/narwhalacademy/zebra-crossing/blob/main/README-Arabic.md)
 -   [繁體中文 (xinès tradicional)](https://github.com/narwhalacademy/zebra-crossing/blob/main/README-繁體中文.md)
@@ -49,10 +49,10 @@
 
 **El modelatge d'amenaces** ens ajuda a identificar els riscos i a decidir com protegir-nos-en. Per crear el teu model d'amenaces, fes-te les preguntes següents:
 
--   **"Quin tipus de perill corro?"** Per exemple, robatoris de dades de targetes de crèdit, espionatge corporatiu o assetjament/revelació d'informació personal en línia (doxing).
--   **"Quin tipus d'actius protegeixo?"** Per exemple: documents confidencials, fotos privades o missatges personals.
+-   **Quins perills corro?** Per exemple, el robatori de dades de la targeta de crèdit, l'espionatge empresarial, l'assetjament o la divulgació de dades personals a Internet sense el meu consentiment.
+-   **Què vull protegir?** Per exemple, documents confidencials, fotos privades o missatges personals.
 
-Recorda, però, que el teu model d'amenaça pot canviar, ja sigui gradualment amb el temps o de manera abrupta, per exemple, quan de sobte s'aprova una nova llei.
+Recorda que el teu model d'amenaces pot canviar gradualment o de cop, per exemple, si s'aprova una nova llei.
 
 ### 🔗 La baula més feble
 
@@ -64,11 +64,11 @@ Recorda, però, que el teu model d'amenaça pot canviar, ja sigui gradualment am
 
 1.  **Sense xifratge:** qualsevol tercer pot interceptar les dades i llegir-les tal qual. Sovint s'anomena "text pla".
 2.  **Xifratge estàndard:** Les dades es xifren de manera que tercers que les intercepten no les poden llegir, però la plataforma que s'utilitza per enviar les dades (p. ex., Facebook Messenger) les pot desxifrar i llegir. La plataforma pot lliurar les dades desxifrades als tribunals si se li ordena.
-3.  **Xifratge d'extrem a extrem:** només l'emissor i el receptor originals poden llegir les dades. La plataforma que s'utilitza per enviar les dades només té la versió xifrada i il·legible. Així que, si els tribunals ordenen a la plataforma que lliuri les dades, no hi ha res d'útil per lliurar.
+3.  **Xifratge d'extrem a extrem:** només l'emissor i el receptor originals poden llegir les dades. La plataforma que s'utilitza per enviar les dades només té la versió xifrada i il·legible. Això protegeix el contingut dels missatges, però la plataforma encara pot conservar metadades.
 
 ### 🧩 Metadades
 
-**Les metadades** són la informació contextual que envolta les teves dades. Per exemple, les metadades d'una trucada telefònica inclouen el número al qual vas trucar i la durada de la trucada (però no el contingut de la conversa). Amb prou metadades, els atacants poden muntar una imatge relativament fiable de qui ets, a qui coneixes i on vas.
+**Les metadades** donen context a les dades. En una trucada telefònica, el número que has marcat i la durada de la trucada són metadades. El contingut de la conversa en queda fora. Si algú aplega prou metadades, pot fer-se una idea força precisa de qui ets, amb qui et relaciones i on vas.
 
 _Malauradament, les proteccions legals al voltant de les metadades solen ser febles o inexistents._
 
@@ -78,7 +78,7 @@ _Malauradament, les proteccions legals al voltant de les metadades solen ser feb
 
 ### 🔍 Identifica comptes importants
 
--   Imagina que un atacant aconsegueix accedir a tots els teus comptes en línia. Quins d'aquests comptes serien realment dolorosos de perdre? Fes-ne una llista i escriu-la.
+-   Imagina que algú aconsegueix accedir a tots els teus comptes en línia. Si en perdessis l'accés, quins et causarien més problemes? Fes-ne una llista.
 -   Normalment, aquesta llista inclou comptes utilitzats per al correu electrònic, la banca en línia, les xarxes socials i potser un o dos relacionats amb la feina.
 -   La llista hauria de ser curta i tenir menys de 10 elements.
 
@@ -138,7 +138,7 @@ La majoria de dispositius nous avui dia tenen les actualitzacions automàtiques 
 
 ---
 
-_👍 Excel·lent! Aquests passos senzills realment et mantindran segur la major part del temps. Pensa que és com tenir una bona i sòlida porta de seguretat a la porta d'entrada. No és infal·lible, però mantindrà casa teva segura la major part del temps. Continua per assegurar els petits detalls que més endavant es podrien convertir en vulnerabilitats._
+_👍 Molt bé! Ja has reforçat la seguretat dels comptes més importants. És com posar una bona porta a l'entrada de casa. Al nivell següent revisaràs detalls que, si els passes per alt, et poden deixar vulnerable._
 
 ---
 
@@ -160,7 +160,7 @@ Per això és essencial que cada compte tingui una contrasenya llarga, única i 
 
 El que funciona millor és diferent per a tothom, i no cal que facis servir una única opció: pots combinar-les com vulguis. Per a una explicació més detallada i completa de les tres opcions, consulta l'article de Michael Horowitz [«The world's BEST password advice](https://michaelhorowitz.com/BestPasswordAdvice.php) ».
 
-De moment, **centra't a assegurar-te que els comptes importants que vas identificar al Nivell 1 tinguin contrasenyes llargues, úniques i difícils d'endevinar**. A continuació, tens una guia pas a pas de les tres opcions:
+De moment, **comprova que cada compte important que has identificat al nivell 1 tingui una contrasenya llarga, única i difícil d'endevinar**. Tot seguit t'expliquem les tres opcions pas a pas.
 
 ##### Opció 1: instal·lar un gestor de contrasenyes (recomanat)
 
@@ -174,7 +174,7 @@ Aquesta és una opció popular per a les persones que se senten còmodes amb fin
 -   **Instal·la l'extensió del gestor de contrasenyes** al navegador web del teu ordinador.
 -   **Crea només contrasenyes de més de 12 caràcters.** Recomanem utilitzar l'opció del gestor de contrasenyes que combina paraules aleatòries i sense relació entre si (p. ex., `planta-camió-nas-estructura-puntes`) perquè sigui fàcil escriure-les en aquells casos poc habituals en què l'emplenament automàtic no funciona.
 -   **La propera vegada que hagis de teclejar la contrasenya d'un altre compte, crea-hi una entrada.** D'aquesta manera, aniràs afegint gradualment qualsevol compte que facis servir sovint al gestor de contrasenyes. Si ho fas a l'ordinador, l'extensió/add-on del navegador del gestor de contrasenyes capturarà les dades automàticament després que les teclegis.
--   **Fixa't que l'aplicació vincula la informació d'inici de sessió a l'URL. (adreça web)** Per tant, si ets en un lloc web i el gestor de contrasenyes no té cap entrada per a ell, vigila especialment que no sigui un lloc web de suplantació d'identitat (phishing).
+-   **El gestor associa les dades d'inici de sessió amb l'adreça web (URL).** Si en una pàgina que et resulta familiar el gestor no et proposa les credencials habituals, comprova l'adreça abans d'escriure-hi res. Podria ser una pàgina falsa.
 -   **Transfereix tots els teus comptes més endavant.** Introduir tots els teus comptes al gestor de contrasenyes trigarà una estona, i és una tasca que és millor deixar per a un altre dia. (Hem col·locat aquesta tasca que porta temps al nostre `Nivell 3`.)
 -   **No utilitzis el gestor de contrasenyes com a aplicació d'autenticació de dos factors.** És millor no posar tots els ous en una mateixa cistella.
 
@@ -201,11 +201,11 @@ Intenta tenir una còpia de seguretat d'aquests documents en un segon lloc.
 
 ### 🧑‍🔬 Configura codis de recuperació per als teus comptes importants
 
-Aquests codis són contrasenyes d'un sol ús i molt llargues que et permeten iniciar la sessió al teu compte si perds els dispositius. És possible que se t'hagi demanat que creessis un codi de recuperació quan vas configurar l'autenticació de dos factors. Són útils per tenir-los en cas d'emergència. Les maneres segures d'emmagatzemar-los inclouen:
+Els codis de recuperació et permeten accedir al compte si perds el dispositiu que fas servir com a segon factor. Potser ja en vas obtenir quan vas activar l'autenticació de dos factors. Desa'ls en un lloc segur al qual puguis accedir encara que perdis el dispositiu.
 
--   Imprimir una còpia en paper i guardar-la en un lloc privat
--   Copiar i enganxar en un fitxer que després es guarda en una carpeta protegida amb contrasenya al teu ordinador (si no saps com fer-ho, t'ensenyarem el nostre mètode preferit al Nivell 4)
--   Si utilitzes un gestor de contrasenyes, pots desar-hi com a nota
+-   Imprimeix-los i guarda'ls en un lloc privat.
+-   Copia'ls en un fitxer i desa'l en una carpeta protegida amb contrasenya a l'ordinador. Al nivell 4 t'expliquem com fer-ho.
+-   Si fas servir un gestor de contrasenyes, pots desar-hi els codis en una nota segura.
 
 Esbrina si el teu compte admet codis de recuperació fent una cerca a Internet de "codis de recuperació" juntament amb el nom del teu compte. Instruccions per a:
 
@@ -220,7 +220,7 @@ Esbrina si el teu compte admet codis de recuperació fent una cerca a Internet d
 
 #### Assegura el telèfon
 
--   **Utilitza un codi de bloqueig no comú ni obvi per al teu telèfon amb almenys 10 dígits.** Recomanem utilitzar una sèrie llarga de números, ja que és més fàcil de teclejar, però també funciona utilitzar tant lletres com números. No obstant això, no es recomana el patró de lliscada, ja que és massa fàcil de replicar per a les persones que t'observen.
+-   **Tria un codi de bloqueig del telèfon d'almenys 10 dígits que sigui difícil d'endevinar.** Una seqüència llarga de xifres és fàcil de teclejar. També pots combinar lletres i xifres. Evita els patrons de desbloqueig perquè algú que t'observi els pot reproduir amb facilitat.
     -   Per canviar-lo:
         -   iOS: `Configuració → Face ID i codi d'accés → Canvia el codi d'accés`
         -   Android: `Configuració → Seguretat → Bloqueig de pantalla`
@@ -228,7 +228,7 @@ Esbrina si el teu compte admet codis de recuperació fent una cerca a Internet d
     -   Instruccions per a:
         -   [iPhone](https://support.apple.com/en-us/118228)
         -   [Android](https://www.androidpolice.com/enable-sim-lock-android-phone-protection/).
-    -   Si et demana un codi PIN de la SIM i no recordes haver-ne configurat cap, pot ser que l'operador hagi establert-ne un per defecte. Ves al lloc web del teu operador de telefonia mòbil per esbrinar quin és.
+    -   Si no recordes haver configurat el PIN de la SIM, consulta la documentació de la targeta o posa't en contacte amb l'operador abans de provar cap codi.
 -   **No permetis que accessoris USB controlin un dispositiu bloquejat:**
     -   iOS: Desactiva `Configuració → Face ID i codi d'accés → Permet l'accés quan està bloquejat: Accessoris USB`.
     -   Android: la configuració està desactivada per defecte i només està disponible si `les Opcions de desenvolupador` estan activades.
@@ -304,18 +304,18 @@ Evita que les invitacions de calendari de persones que no coneixes apareguin aut
 -   Outlook: `Fitxer → Opcions → Calendari → Acceptació o rebuig automàtics → Acceptar/Rebre automàticament i Suprimir les reunions cancel·lades`
 -   iCloud: A iOS: Ves a `Configuració → [El teu nom] → iCloud → Dades emmagatzemades a iCloud: Veure-ho tot → Calendari iCloud → Enviar i rebre → Rebre` i selecciona `Correu electrònic` per a cada compte.
 ---
-_👍👍 Enhorabona! T'has endinsat sense por a la configuració —fent clic, tocant i lliscant— per tancar les llacunes de seguretat dels teus comptes i dispositius. Ara la següent secció tracta sobre aprendre i revisar els teus hàbits i reflexos pel que fa a la seguretat digital, així que serà principalment de lectura i reflexió (en lloc de tocar/fer clic als teus dispositius). No obstant això, encara recomanem que facis una pausa ara mateix perquè et mereixes de debò el que et queda de dia lliure._
+_👍👍 Enhorabona! Ja has revisat la configuració dels comptes i els dispositius. Ara et mereixes un descans. Quan tornis, repassarem com reaccionar davant de situacions habituals, com ara rebre un missatge sospitós._
 
 ---
 ## 💪🏽 Intermedi: Revisió d'hàbits i reflexos
 
 ### 🎣 Vigila amb els intents de suplantació d'identitat (phishing)
 
-Un frau de phishing és un correu electrònic o un missatge de text en què un atacant intenta enganyar-te perquè li donis la teva contrasenya o altres dades d'inici de sessió. Per defensar-te:
+En un intent de suplantació d'identitat (*phishing*), algú es fa passar per una persona o una entitat de confiança per aconseguir que li donis la contrasenya o altres dades d'accés. Aquestes precaucions et poden ajudar a detectar l'engany.
 
 -   **Confia en la teva intuïció.** Si sents que alguna cosa no va bé —ja sigui per la manera com està escrit el text, l'aspecte dels gràfics o una sol·licitud inusual per primera vegada d'un proveïdor de serveis—, probablement ho sigui.
 -   **Verifica qui ho envia.** Revisa el nom de l'emissor, el número de telèfon o l'adreça de correu electrònic. Si és un correu electrònic, assegura't de llegir atentament la part que ve després del símbol `@`.
--   **Però recorda que les dades de l'emissor es poden falsificar.** Passa rarament, però tècnicament és possible posar un nom, una adreça de correu electrònic o un número de telèfon fals. Per tant, comprovar les dades de l'emissor no és un procés 100 % fiable.
+-   **Tingues present que les dades del remitent es poden falsificar.** Que reconeguis el nom, l'adreça de correu o el número de telèfon no garanteix que el missatge sigui autèntic.
 -   **Pensa-t'ho dues vegades abans de fer clic en un enllaç.** Quan tinguis dubtes, examina atentament el domini de l'enllaç. Per veure'l sense obrir l'enllaç:
     -   En dispositius mòbils:
         -   iOS: Mantén premut l'enllaç fins que aparegui una previsualització. A la part superior dreta, prem `Oculta la previsualització`. A partir d'aleshores, l'iOS mostrarà l'URL complet cada vegada que mantinguis premut un enllaç.
@@ -327,7 +327,7 @@ Un frau de phishing és un correu electrònic o un missatge de text en què un a
 -   **Després de fer clic en enllaços, escaneja la barra d'adreces URL del teu navegador web.**
     -   Hi ha una icona d'advertiment vermella o una etiqueta de 'No segur'? Això significa que el lloc web s'està executant sense xifrar en `http` (en lloc `d'https`).
     -   L'adreça de domini està mal escrita?
--   **Així que si tens cap dubte, no facis clic a l'enllaç.** En gairebé tots els casos, de fet no cal que facis clic a l'enllaç. Si el missatge està vinculat a una transacció o un compte, sempre pots anar al lloc web original per consultar-ne els detalls.
+-   **Si tens dubtes, no facis clic a l'enllaç.** Si el missatge fa referència a una operació o a un compte, entra directament a l'aplicació o al web oficial per comprovar-ne els detalls.
 
 ### 🗄️ Ves amb compte amb els fitxers adjunts
 
@@ -335,7 +335,7 @@ Un frau de phishing és un correu electrònic o un missatge de text en què un a
     -   En cas de dubte, respon a l'enviament original per preguntar què és.
     -   Al correu electrònic, previsualitza els fitxers adjunts dins de l'aplicació o el lloc web. A Gmail i Proton Mail, simplement fent clic a l'adjunt es mostra la seva previsualització, que s'executa en un entorn segur dins del programa de correu.
     -   Demana al remitent que utilitzi un servei d'intercanvi de fitxers (Dropbox, Google Drive, Tresorit), que també tenen el seu propi sistema de previsualització en línia.
--   **Puja els fitxers adjunts sospitosos a [VirusTotal](http://www.virustotal.com)** perquè els analitzin. _Tingues en compte que els fitxers enviats a VirusTotal es poden compartir amb diversos investigadors de seguretat, així que no enviïs informació sensible._
+-   **Abans de pujar un fitxer sospitós a [VirusTotal](https://www.virustotal.com/), comprova si pot contenir informació sensible.** Els fitxers que hi envies es poden compartir amb investigadors de seguretat. Si el fitxer és confidencial o no saps què conté, no el pugis.
 
 ### 🫡 Digues sí a les actualitzacions
 
@@ -357,7 +357,7 @@ Un frau de phishing és un correu electrònic o un missatge de text en què un a
 -   **Revisa regularment les aplicacions instal·lades al teu telèfon.** Elimina les que ja no fas servir.
 -   **Esborra adequadament els teus dispositius abans de donar-los o regalar-los.** Si has xifrat els teus telèfons i ordinadors (com s'ha suggerit abans), un restabliment de fàbrica estàndard funcionarà en la majoria de casos.
     -   Si vols una capa de seguretat addicional per a les unitats de disc del teu ordinador, consulta [la guia de Wired sobre aquest tema](https://www.wired.co.uk/article/securely-wipe-android-iphone-hard-disk).
--   **Has de enviar una contrasenya a algú? Separa-la per la meitat i envia-la per dos canals diferents.** Per exemple, envia la meitat de la contrasenya per correu electrònic i l'altra meitat per trucada de veu.
+-   **Has d'enviar una contrasenya a algú? Separa-la per la meitat i envia-la per dos canals diferents.** Per exemple, envia la meitat de la contrasenya per correu electrònic i l'altra meitat per telèfon.
 
 ### 🆘 Informa't sobre la funció SOS d'emergència del teu telèfon
 
@@ -366,7 +366,7 @@ Un frau de phishing és un correu electrònic o un missatge de text en què un a
 
 ---
 
-_🥳 La seguretat digital té tant a veure amb les coses que fas cada dia com amb la configuració dels teus dispositius i aplicacions. No dubtis a tornar més endavant per revisar aquests hàbits i reflexos; no esperem que ningú se'ls aprengui de memòria a la primera lectura. Ara, la nostra següent secció tracta sobre com millorar la teva privadesa digital, i és un tema dens perquè, a cada cantonada, hi ha alguna empresa que intenta recollir i vendre les nostres dades al millor postor. Esperem que estiguis a punt per recuperar (una part del) control de les teves dades!_
+_🥳 La seguretat digital també depèn dels hàbits de cada dia. Torna a aquest apartat sempre que et calgui. Al nivell següent veuràs com recuperar part del control sobre les dades que les empreses recullen i comercialitzen._
 
 ---
 
@@ -376,7 +376,7 @@ _🥳 La seguretat digital té tant a veure amb les coses que fas cada dia com a
 
 #### A les xarxes socials i a les aplicacions de missatgeria
 -   **Revisa la configuració de privadesa de les xarxes socials i les aplicacions de missatgeria que fas servir sovint.** Comprova qui pot veure el teu contingut, quina informació teva es fa pública i què comparteixes amb aplicacions de tercers o anunciants.
--   **Sempre que sigui possible, desactiva els rebuts de lectura a les aplicacions de missatgeria.** Al principi pot semblar incòmode, però a la llarga tindràs més privadesa i llibertat quan la gent _no_ sàpiga si has llegit els seus missatges o no.
+-   **Sempre que puguis, desactiva les confirmacions de lectura a les aplicacions de missatgeria.** Així podràs decidir quan respons sense que els altres sàpiguen si ja has llegit el missatge.
 -   Aquí tens enllaços i instruccions per a les plataformes/aplicacions més utilitzades:
     -   **Plataformes/aplicacions amb configuració de privadesa disponible a través d'un navegador d'escriptori:**
         -   Facebook: [Revisió de la privadesa](https://www.facebook.com/privacy/checkup/)
@@ -405,7 +405,7 @@ _🥳 La seguretat digital té tant a veure amb les coses que fas cada dia com a
 -   **Evita que les imatges es carreguin automàticament als teus correus electrònics**, perquè les empreses les utilitzen com una manera de fer-te un seguiment.
     -   Gmail: A l'ordinador, ves a `Configuració ⚙️ → Mostra tota la configuració → General → Imatges` i tria l'opció de preguntar abans de mostrar imatges externes. Si confies en un remitent, pots permetre que se'n mostrin sempre les imatges des d'un dels seus missatges. Per canviar aquesta preferència, obre els detalls del remitent amb la fletxa de la capçalera del missatge.
     -   Proton Mail: No cal, ja que tenen una funció que carrega les imatges als seus propis servidors abans d'enviar-t'les. [Més informació aquí](https://proton.me/support/protonmail-images).
-    -   Tuta Mail: La càrrega d'imatges està desactivada per defecte, però pots activar la càrrega automàtica d'un remitent a la vegada. Al missatge de descàrrec de responsabilitat `de càrrega automàtica d'imatges` que apareix a sota de la informació del remitent, fes clic `a Sempre confiar en el remitent` (al mòbil, primer fes clic `a Més`). Per revertir aquesta decisió, toca els tres punts a la cantonada superior dreta i després fes clic o toca `a Bloqueja el contingut extern`.
+    -   Tuta Mail: Per defecte, les imatges externes no es carreguen. Si vols permetre que es carreguin sempre les d'un remitent concret, obre l'avís que hi ha sota les dades del remitent i tria l'opció de confiar-hi sempre. Al mòbil, toca primer `Més`. Per desfer el canvi, obre el menú dels tres punts de la part superior dreta i tria `Bloqueja el contingut extern`.
 #### Al teu telèfon
 -   **Revisa quines aplicacions del teu telèfon intel·ligent tenen accés a les teves dades de localització.** Desactiva l'accés per a les aplicacions que no el necessiten i minimitza el nombre d'aplicacions que rastregen la teva ubicació.
     -   iOS: `Configuració → Privadesa i seguretat → Serveis de localització`
@@ -440,7 +440,7 @@ _🥳 La seguretat digital té tant a veure amb les coses que fas cada dia com a
     -   **Google Nest:** ves a [Controls d'activitat](https://myaccount.google.com/activitycontrols/audio) de Google Home i desmarca `Inclou enregistraments d'àudio`.
     -   **Apple HomePod:** al telèfon vinculat a l'altaveu, ves a: `aplicació Home → [icona de l'HomePod] → Configuració de l'accessori → Anàlisi i millora` i desactiva totes les opcions.
     -   **Sonos:** Consulta [les suggerències de la Fundació Mozilla](https://www.mozillafoundation.org/en/privacynotincluded/sonos-smart-speakers/).
--   **Per a les televisors intel·ligents, assegura't desactivar la funcionalitat de seguiment de dades del fabricant,** també coneguda com a reconeixement automàtic de contingut (ACR).
+-   **Si tens un televisor intel·ligent, desactiva el reconeixement automàtic de continguts (ACR).** Aquesta funció permet al fabricant fer un seguiment del que mires.
     -   Instruccions de: [Consumer Reports](https://www.consumerreports.org/privacy/how-to-turn-off-smart-tv-snooping-features-a4840102036/)
 
 ### 🕸️ Actualitza el navegador web del teu telèfon i del teu ordinador
@@ -514,7 +514,7 @@ Algunes plataformes que faciliten aquestes coses sovint tenen configuracions de 
 
 ---
 
-_👍👍👍 Uf! Dona't un cop a l'esquena, perquè navegar per tot això no ha estat gens fàcil. Però esperem que ara sentis que tens molt més control de les dades que envies al món. Les nostres recomanacions no són de cap manera exhaustives, però haurien de proporcionar-te un nivell de privadesa raonable sense haver de sacrificar la comoditat i la diversió de la tecnologia. De nou, et recomanem que facis un bon descans abans de passar a la següent secció, on presentem els nostres consells i eines preferits per ser més segurs i privats en línia._
+_👍👍👍 Ja has completat el nivell 3! Ara tens més control sobre les dades que comparteixes. Fes una pausa abans de passar al nivell 4, on trobaràs més eines i consells per protegir la teva privadesa en línia._
 
 ---
 
@@ -522,7 +522,7 @@ _👍👍👍 Uf! Dona't un cop a l'esquena, perquè navegar per tot això no ha
 
 ### 🔐 Afegeix una capa de protecció als fitxers sensibles
 
--   **Identifica els fitxers als quals no vols que altres hi accedeixin.** Això pot incloure fotos privades, escanejats del passaport i documents financers.
+-   **Identifica els fitxers que vols mantenir en privat.** Poden ser fotos personals, còpies escanejades del passaport o documents financers.
 -   **Crea una caixa forta xifrada i protegida amb contrasenya per als fitxers de l'ordinador:**
     -   Eina recomanada: [Cryptomator](https://cryptomator.org/).
     -   Pots desar la caixa forta al núvol o a l'ordinador. Tria l'opció que et convingui més segons com en vulguis fer les còpies de seguretat.
@@ -586,11 +586,11 @@ _👍👍👍 Uf! Dona't un cop a l'esquena, perquè navegar per tot això no ha
 
 #### Tingues en compte què poden veure els altres en una conversa de grup
 
-Les aplicacions de missatgeria utilitzen el teu número de telèfon o un nom d'usuari com a identificador únic (que la resta de persones utilitza per afegir-te a la plataforma). Per tant, **el teu número de telèfon o nom d'usuari és visible per a tothom amb qui estàs en un xat de grup**, juntament amb el nom i la foto del teu perfil.
+Per afegir-te a una conversa, sovint cal un número de telèfon o un nom d'usuari. **Abans d'entrar en un grup, comprova quines dades teves podran veure els altres membres.** La visibilitat del número de telèfon, el nom i la foto de perfil depèn de l'aplicació i de la configuració de privadesa.
 
-A continuació, es detalla quins identificadors únics són visibles per als altres en una conversa de grup a les aplicacions de missatgeria populars:
+Què poden veure els altres membres del grup a cada aplicació?
 
--   **Signal:** número de telèfon per defecte si ja formes part de la llibreta d'adreces del destinatari, cap identificador únic si no (però pots crear un nom d'usuari i deixar de compartir el teu número de telèfon per complet)
+-   **Signal:** Per defecte, només veuen el teu número les persones que ja el tenen desat als contactes. Pots compartir un nom d'usuari per iniciar una conversa sense donar el número. Consulta [les opcions de privadesa del número de telèfon](https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames).
 -   **Wire:** nom d'usuari (ningú més pot veure l'adreça de correu electrònic o el número de telèfon que vas fer servir per registrar el teu compte)
 -   **Telegram:** número de telèfon per defecte (però pots configurar un nom d'usuari i deixar de compartir el teu número de telèfon)
 -   **WhatsApp:** número de telèfon
@@ -641,7 +641,7 @@ Si no vols donar el teu número de telèfon personal, considera obtenir un núme
 
 ### 🙃 Protegeix la resta dels teus comptes
 
-Has creat contrasenyes úniques per als comptes importants al `Nivell 2`, però hauries de planificar un dia per ocupar-te de la resta dels teus comptes en línia. No és una tasca urgent, per això l'hem posat tan avall a la llista, però requerirà força temps i esforç. Pots fer-ho ara o marcar-ho com a tasca pendent per més endavant.
+Al nivell 2 has creat contrasenyes úniques per als comptes més importants. Ara toca revisar la resta. Com que pot portar força feina, pots fer-ho ara o reservar-hi una estona un altre dia.
 
 -   **Fes una llista de tots els comptes actius i dels comptes que continguin la teva informació privada.** No et preocupis per trobar tots els comptes, sempre els podràs gestionar més endavant.
 -   **Si ja no utilitzes un compte, considera iniciar-hi la sessió per desactivar-lo o suprimir-lo.** Potser alguns comptes tenen un valor sentimental, però la majoria no.
@@ -653,9 +653,9 @@ Has creat contrasenyes úniques per als comptes importants al `Nivell 2`, però 
 
 ---
 
-_👍👍👍👍 Uau, ho has aconseguit. Has completat els quatre nivells! Has bloquejat totes les coses (grans i petites), has augmentat dràsticament la teva privadesa digital i has aconseguit eines i consells súper segurs. Has fet tot el que creiem que és útil per a tothom. Regala't alguna cosa bonica com a recompensa, sens dubte._
+_👍👍👍👍 Enhorabona, has completat els quatre nivells! Has reforçat la seguretat dels comptes i els dispositius i has revisat quines dades comparteixes. És un bon moment per celebrar-ho._
 
-_A partir d'ara, oferim recomanacions per a casos especials (escenaris) i, a continuació, una petita secció de bonificació per a usuaris tècnics. Si cap dels escenaris no s'aplica a tu ara mateix, ja ho tens tot a punt. Recorda que els escenaris seran aquí si mai els necessites!_
+_Tot seguit trobaràs recomanacions per a situacions concretes i, més endavant, eines per a persones amb coneixements tècnics. Si ara mateix cap escenari s'ajusta al teu cas, pots deixar-ho aquí i tornar-hi quan et calgui._
 
 ---
 
