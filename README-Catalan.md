@@ -1221,3 +1221,312 @@ Si el que vols és deixar de veure les publicacions d'algú, silenciar-lo pot se
 
 ---
 
+### 👀 Elimina informació personal teva d'Internet
+
+Si aviat tindràs més projecció pública o si pateixes assetjament, revisa què pot descobrir algú que et busqui a Internet. Si necessites documentar un abús, conserva les proves en un lloc segur abans de retirar el contingut.
+
+#### Revisa què mostres a les xarxes socials
+
+Potser n'hi ha prou d'amagar o esborrar publicacions antigues, sobretot si revelen on vius, quins llocs freqüentes o amb qui et relaciones. Els noms i la ubicació dels menús poden variar segons la versió de l'aplicació.
+
+##### Facebook
+
+- **Mira el perfil tal com el veu algú que no és amic teu.** A l'ordinador, obre el perfil i busca la icona de l'ull al costat d'`Edita el perfil`. Al mòbil, toca els tres punts al costat d'`Afegeix a la història` i tria `Visualitza com a`. Retira la informació que no vulguis fer pública o limita qui la pot veure.
+- **Limita als amics la visibilitat de les publicacions anteriors.** A l'ordinador, busca `Configuració → Privadesa → Limita les publicacions anteriors`. Al mòbil, obre `Configuració i privadesa → Configuració` i busca aquesta opció entre els controls de privadesa de les publicacions.
+- **Per gestionar diverses publicacions alhora**, ves a `Configuració i privadesa → Registre d'activitat → Les teves publicacions`. Selecciona-les i tria si les vols arxivar o enviar a la paperera.
+
+##### Instagram
+
+- **Abans d'esborrar res**, pots descarregar una còpia del contingut. A l'aplicació, ves a `Configuració i activitat → Centre de comptes → La teva informació i els teus permisos` i busca l'opció de descarregar o exportar la informació.
+- Obre una foto o un vídeo i toca els tres punts de l'extrem superior dret per eliminar aquella publicació.
+- Per gestionar-ne diverses alhora, ves a `Configuració i activitat → La teva activitat → Fotos i vídeos`. Tria publicacions, *reels* o vídeos, toca `Selecciona` i marca els elements que vols arxivar o suprimir.
+- Si no vols que es desin automàticament les històries, busca `Arxivament i descàrrega` a la configuració i desactiva l'opció de desar les històries a l'arxiu. Quan passin les 24 hores de publicació, no hi podràs recuperar les històries noves que no hagis desat.
+
+##### X (Twitter)
+
+- Utilitza la [cerca avançada](https://twitter.com/search-advanced) per localitzar publicacions concretes i esborrar-les una per una.
+- Per eliminar-ne moltes alhora, pots valorar [Cyd](https://cyd.social/), [TweetDelete](https://tweetdelete.net/) o [TweetDeleter](https://tweetdeleter.com/) 💰. Revisa els permisos que et demanen i revoca'ls quan acabis.
+
+##### Mastodon
+
+Entra al web del teu servidor i ves a `Preferències → Supressió automàtica de publicacions`. Revisa l'antiguitat a partir de la qual s'esborraran les publicacions i les excepcions que pots establir.
+
+##### LinkedIn
+
+Revisa les [opcions de visibilitat](https://www.linkedin.com/psettings/data-visibility). Limita especialment qui pot veure o descarregar la teva adreça electrònica i qui pot consultar la teva xarxa de contactes.
+
+##### Reddit i altres fòrums
+
+Comprova què passarà amb els missatges abans de tancar el compte. A Reddit, suprimir el compte deixa publicats els comentaris i les entrades. Si els vols retirar, fes-ho mentre encara hi tinguis accés. També hi ha [eines de tercers per gestionar moltes publicacions](https://social.techjunkie.com/how-to-delete-all-reddit-posts/). Abans d'utilitzar-les, comprova'n la procedència i els permisos.
+
+#### Desactiva temporalment els comptes de les xarxes socials
+
+Si només vols reduir la teva visibilitat durant una temporada, comprova si la plataforma et permet desactivar el compte sense suprimir-lo. **Abans de confirmar, llegeix què passarà amb les dades i fins quan podràs recuperar el compte.**
+
+- **Facebook:** consulta [com desactivar el compte](https://www.facebook.com/help/224562897555674). La desactivació temporal i la sol·licitud de supressió tenen conseqüències diferents.
+- **Instagram:** segueix les [instruccions per desactivar temporalment el compte](https://help.instagram.com/370452623149242/) si vols tornar-hi més endavant.
+- **X (Twitter):** consulta [com funciona la desactivació](https://help.twitter.com/en/managing-your-account/how-to-deactivate-twitter-account). Si no reactives el compte dins del termini indicat, habitualment de 30 dies, el pots perdre definitivament.
+- **Snapchat:** revisa [els passos i els terminis de supressió](https://support.snapchat.com/en-US/a/delete-my-account1). Si vols conservar el compte, apunta't la data límit per reactivar-lo.
+
+#### Demana que retirin informació teva de comptes o webs d'altres persones
+
+Les sol·licituds poden trigar a resoldre's. Anota quan i a qui les has enviades i conserva les respostes per si cal insistir-hi.
+
+- Si tens disponible l'eina [Resultats sobre tu de Google](https://myactivity.google.com/results-about-you), utilitza-la per trobar pàgines que relacionin el teu nom amb el telèfon, el domicili o l'adreça electrònica i sol·licitar que deixin d'aparèixer als resultats.
+- També pots adreçar la petició directament a [Google](https://support.google.com/websearch/troubleshooter/3111061?hl=en) o [Bing](https://www.microsoft.com/en-ca/concern/bing). **Retirar un resultat del cercador no esborra la pàgina original.** Per retirar el contingut, contacta també amb qui el publica, si fer-ho és segur. A Espanya, consulta la informació de l'[AEPD sobre el dret a l'oblit als cercadors](https://www.aepd.es/preguntas-frecuentes/17-internet-y-redes-sociales/FAQ-1706-ejercicio-del-derecho-al-olvido).
+- [Demana a Google Maps](https://support.google.com/maps/answer/15439776) que difumini la imatge de casa teva a Street View.
+- Revisa les ressenyes que has deixat a Google Maps, Yelp i serveis semblants. Elimina les que permetin deduir on vius o quins llocs freqüentes.
+- Consulta la [guia de la Cyber Civil Rights Initiative](https://www.cybercivilrights.org/online-removal) per demanar que les xarxes socials retirin publicacions o continguts que incompleixen les seves normes.
+- Si vols gestionar personalment les sol·licituds als intermediaris de dades, consulta la [llista BADBOOL de Yael Grauer](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List). Si ja pagues un servei de retirada, la [taula complementària](https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/) et pot ajudar a detectar quins llocs queden per cobrir.
+- Si prefereixes delegar la feina 💰, [BADBOOL](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List?tab=readme-ov-file#additional-options-paid-and-free) proposa [EasyOptOuts](https://easyoptouts.com/) per a webs en anglès, tant d'accés públic com de pagament.
+- Si vius als Estats Units, [Permission Slip, de Consumer Reports](https://www.permissionslipcr.com/), permet automatitzar sol·licituds a empreses del país.
+
+#### Demana canvis en articles i notícies que parlen de tu
+
+L'objectiu és reduir el risc. Pot ser difícil retirar totes les còpies d'una notícia, especialment si l'ha publicada un mitjà de gran difusió.
+
+- **Contacta amb qui va signar l'article, amb la redacció o amb la persona que et va atendre.** Explica la situació i concreta quina dada et posa en risc i quin canvi demanes.
+- Si creus que contactar-hi podria tornar a atreure l'atenció sobre tu, valora abans si et convé fer-ho.
+- Si l'article és antic, explica com n'és de fàcil trobar-lo encara avui als cercadors.
+- Si el mitjà rebutja la petició, pots demanar assessorament jurídic per valorar les opcions que tens.
+
+#### Limita l'exposició de les dades personals
+
+- Repassa l'escenari sobre com protegir la identitat en cites, esdeveniments i activitats col·lectives.
+- Per evitar donar l'adreça de casa quan reps correspondència, valora llogar un apartat de correus. Als Estats Units també hi ha serveis com [Earth Class Mail](https://www.earthclassmail.com/).
+  - Si vius als Estats Units i has patit abusos o treballes en l'àmbit sanitari, consulta si et pots acollir a un [programa de confidencialitat de l'adreça](https://en.wikipedia.org/wiki/Address_confidentiality_program). Els requisits varien segons l'estat.
+- Tanca els comptes antics que ja no necessitis. El directori [JustDeleteMe](https://justdeleteme.xyz/) t'ajudarà a trobar les pàgines de baixa.
+
+---
+
+### 🧹 Fes neteja de missatges i dades antics
+
+Si algú et roba el dispositiu i aconsegueix desbloquejar-lo o hi accedeix sense permís, les dades que hi conserves poden quedar exposades. Revisa què et cal portar a sobre, sobretot al mòbil. Et proposem fer-ho un cop l'any i abans d'un viatge important.
+
+**Abans d'esborrar res, comprova que pots obrir la còpia dels fitxers que vols conservar.** Si sincronitzes dispositius, esbrina si la supressió es propagarà a la resta de dispositius i al núvol.
+
+#### Correu electrònic
+
+##### Gmail
+
+1. Segueix [aquestes instruccions](https://support.google.com/accounts/answer/3024190) per descarregar les dades, inclosos els correus, amb Google Takeout.
+2. Si només vols exportar els missatges d'un període, per exemple del 2015 al 2020, [crea una etiqueta per als missatges d'aquell interval](https://support.cloudhq.net/how-to-create-a-gmail-label-with-email-messages-in-certain-date-range/) i selecciona-la a Google Takeout.
+3. Un cop verificada l'exportació, [filtra els correus per dates](https://zapier.com/blog/how-to-mass-delete-emails-gmail/#date) o obre l'etiqueta que has creat. Revisa els resultats abans de seleccionar tots els missatges i enviar-los a la paperera.
+
+#### Aplicacions de missatgeria
+
+##### WhatsApp
+
+- Per esborrar una conversa, llisca el dit sobre el xat o mantén-lo premut, segons el dispositiu, i tria l'opció de suprimir-lo.
+- Per buidar les converses i mantenir els xats a la llista, busca `Configuració → Xats → Buida tots els xats`.
+- Per treure les converses de la llista, busca `Suprimeix tots els xats`. Per suprimir un grup de la teva llista pot ser que primer n'hagis de sortir.
+- Revisa si vols mantenir les còpies automàtiques a `Configuració → Xats → Còpia de seguretat dels xats`. Desactivar les còpies futures no elimina les que ja existeixen. Per gestionar les anteriors, consulta les instruccions per a [iOS](https://faq.whatsapp.com/iphone/chats/how-to-turn-off-icloud-backup/) i [Android](https://faq.whatsapp.com/android/how-to-delete-backups/).
+
+##### Missatges d'Apple i iMessage
+
+- Si vols conservar els missatges abans d'esborrar-los, [imessage-exporter](https://github.com/ReagentX/imessage-exporter/) és una eina gratuïta de tercers que s'utilitza des del terminal. Aquest [tutorial pas a pas](https://www.cultofmac.com/how-to/back-up-messages) explica el procés.
+- A iOS, ves a `Configuració → Aplicacions → Missatges → Conserva els missatges`. Pots triar que s'eliminin automàticament al cap de 30 dies o d'un any. Revisa l'avís sobre els missatges antics abans de confirmar.
+
+##### Signal
+
+Si el temporitzador dels missatges no és suficient, pots eliminar converses una per una o buscar l'opció d'esborrar tot l'historial a `Configuració → Xats`. Esborrar la teva còpia no elimina les dels altres participants.
+
+##### Instagram
+
+- [Exporta la informació del compte](https://help.instagram.com/181231772500920) per conservar les publicacions i les històries que t'interessin.
+- [Desactiva l'arxivament automàtic](https://www.facebook.com/help/1935507879999791/) si no vols desar les històries noves. Revisa l'arxiu per separat i suprimeix les històries antigues que ja no hi vulguis conservar.
+- Per gestionar els missatges directes, obre la safata d'entrada i comprova si el menú dels tres punts ofereix l'opció de seleccionar diversos xats. Aquesta funció pot variar segons el tipus de compte.
+
+#### Fotos i vídeos
+
+Si vols reduir el contingut accessible des del telèfon, copia les fotos i els vídeos a l'ordinador i fes-ne una còpia de seguretat independent. Amb Fotos a l'iCloud o Google Fotos, els fitxers poden continuar accessibles des del mòbil encara que n'hagis tret la còpia local. **Comprova si l'opció que tries allibera espai al dispositiu o esborra el fitxer de la biblioteca sincronitzada.**
+
+##### De l'iPhone o d'un telèfon Android a un Mac
+
+Connecta el telèfon amb un cable USB, desbloqueja'l i autoritza la connexió. Si el Mac el reconeix com a càmera, obre *Captura d'Imatge* i segueix les [instruccions d'importació](https://blinksandbuttons.net/how-to-download-pictures-from-camera-to-mac/). Si el dispositiu ho permet, també hi podràs seleccionar diverses fotos per eliminar-les després de comprovar la còpia.
+
+##### D'Android a un ordinador amb GNU/Linux
+
+A Ubuntu, Debian, Linux Mint, Fedora, openSUSE o Arch Linux, connecta el telèfon amb un cable USB de dades i desbloqueja'l. A la notificació USB, tria la transferència de fitxers (MTP). Obre el dispositiu amb *Fitxers* del GNOME, *Dolphin* de KDE, *Nemo* de Cinnamon o *Thunar* d'Xfce. Copia la carpeta `DCIM` i revisa també `Pictures`, `Movies` i les carpetes de les aplicacions. Si el telèfon no hi apareix, comprova que el gestor de fitxers tingui instal·lat el suport per a MTP.
+
+#### Historial de navegació
+
+Si l'historial revela informació que vols mantenir en privat, revisa quin període i quines dades vols esborrar. L'historial de descàrregues i els fitxers descarregats es gestionen per separat.
+
+- **Firefox a GNU/Linux, macOS i Windows:** obre el menú `Historial → Esborra l'historial recent`. Tria l'interval i marca l'historial de navegació i de baixades. Si també esborres les galetes, pot ser que hagis de tornar a iniciar sessió.
+- **Safari a l'iPhone:** ves a `Configuració → Aplicacions → Safari → Esborra l'historial i les dades dels llocs web`.
+
+#### Altres dades
+
+A **Google Drive**, revisa l'apartat `Compartit amb mi`. Hi poden aparèixer documents compartits que només has obert una vegada. Treure'ls de la llista no suprimeix l'original de qui els ha compartit.
+
+---
+
+### 💔 Actua davant del programari d'assetjament i espionatge
+
+Si una persona propera, sovint la parella o l'exparella, utilitza una aplicació oculta per vigilar-te sense consentiment, parlem de *programari d'assetjament* (*stalkerware*). També podria obtenir informació a través de comptes compartits o de la ubicació del telèfon.
+
+**Si et fa por com pot reaccionar aquesta persona, busca ajuda des d'un dispositiu segur abans de fer canvis.** Tancar sessions, retirar permisos o eliminar una aplicació pot alertar qui et vigila i fer desaparèixer proves. Si llegir aquesta guia al teu dispositiu et posa en risc, continua des del telèfon d'algú de confiança.
+
+#### Si en tens sospites i pots fer comprovacions sense posar-te en perill
+
+- **Anota els incidents en un lloc segur.** Pots fer servir una llibreta que només tu puguis consultar. Apunta quan ha passat cada cosa i quina informació semblava conèixer l'altra persona.
+- **Revisa els accessos que havies compartit.** Potser encara té accés al calendari, a un compte conjunt, als àlbums de fotos o a un dispositiu vinculat.
+- **Consulta les sessions obertes** dels comptes importants des d'un dispositiu de confiança. Tingues present que un inici de sessió nou pot generar una notificació. Consulta les instruccions de [Gmail](https://support.google.com/mail/answer/45938?#zippy=%2Cconcurrent-session-information), [Facebook](https://www.facebook.com/help/211990645501187), [Instagram](https://help.instagram.com/2761108904184084), [X (Twitter)](https://help.twitter.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps#sessions) i [Microsoft](https://support.microsoft.com/en-us/account-billing/check-the-recent-sign-in-activity-for-your-microsoft-account-5b3cfb8e-70b3-2bd6-9a56-a50177863357).
+- **Comprova amb qui comparteixes la ubicació** a [Google Maps](https://support.google.com/maps/answer/7326816) i a [Buscar d'Apple](https://support.apple.com/en-ca/HT210514).
+- **A l'iPhone**, ves a `Configuració → Privadesa i seguretat → Comprovació de seguretat` per revisar amb qui comparteixes dades i quines aplicacions hi tenen accés. Abans de revocar cap accés, pensa si algú ho podria detectar.
+- **Si sospites que hi ha programari espia avançat**, pots consultar les opcions d'anàlisi d'[iVerify](https://iverify.io/products/basic). Cap resultat negatiu no descarta per si sol la vigilància. Reiniciar el dispositiu pot interrompre temporalment alguns processos, però no garanteix que el problema desaparegui.
+- **No eliminis de seguida les aplicacions sospitoses.** Potser et caldrà conservar-les com a prova o preparar un pla de seguretat abans de retirar-les.
+- **Repassa els nivells 1 a 4** quan puguis fer-ho amb seguretat. Revisa la privadesa dels comptes, els mètodes de recuperació i les aplicacions que no reconeguis al telèfon i a l'ordinador. Quan sigui segur, canvia les contrasenyes dels comptes importants des d'un altre dispositiu de confiança.
+  - **iPhone:** llisca cap a l'esquerra fins a la biblioteca d'aplicacions. Si hi ha una carpeta d'aplicacions ocultes al final, obre-la amb Face ID o el codi del dispositiu.
+  - **Android:** consulta `Configuració → Aplicacions → Mostra totes les aplicacions`. Revisa també si el fabricant ofereix un espai privat o perfils addicionals.
+- **Observa si hi ha altres indicis.** La bateria es descarrega molt més de pressa? La connexió de l'ordinador s'ha alentit? Reps avisos d'inicis de sessió que no reconeixes? Algú et demana de sobte que li deixis el telèfon? Aquests fets poden tenir altres explicacions.
+- **Comprova si hi ha localitzadors desconeguts que es desplacen amb tu.** Consulta les instruccions per detectar AirTags amb [iOS](https://support.apple.com/HT212227) o [Android](https://support.apple.com/HT212227#trackerdetect) i les de [Tile](https://tileteam.zendesk.com/hc/articles/4415488529943). També tens AirGuard per a [iOS](https://apps.apple.com/us/app/airguard-tracking-protection/id1659427454) i [Android](https://github.com/seemoo-lab/AirGuard).
+
+#### Si creus que et vigilen i tens por
+
+No cal que ho afrontis en solitari. Si hi ha perill immediat, posa't fora de perill i truca als serveis d'emergència.
+
+- **Parla amb algú de confiança** des d'un telèfon al qual l'altra persona no tingui accés. Demana-li que t'escolti i t'ajudi a valorar el risc.
+- **Contacta amb una entitat especialitzada en violència en l'àmbit de la parella o vigilància digital.** Algunes et poden ajudar a conservar proves i a retirar el programari amb seguretat. Consulta el [directori internacional de la Coalition Against Stalkerware](https://stopstalkerware.org/resources/) i les seves [orientacions per a persones afectades](https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/).
+- **Si és segur, conserva còpies digitals o impreses** dels missatges, correus i registres de trucades. Desa-les fora de l'abast de la persona que et vigila. Consulta la [guia de l'NNEDV per documentar i conservar proves](https://www.womenslaw.org/about-abuse/abuse-using-technology/evidence-issues-cases-involving-technology/digital-evidence).
+- **Quan hagis valorat els riscos i preservat les proves necessàries**, demana ajuda per decidir si convé restablir el dispositiu de fàbrica o substituir-lo. Si el tornes a configurar, instal·la manualment les aplicacions de confiança i recupera només les dades que necessitis. Restaurar una còpia completa podria recuperar configuracions o aplicacions no desitjades. Canviar de dispositiu tampoc resol els accessos que algú conservi als teus comptes.
+
+#### Altres recursos
+
+- Consumer Reports — [Com impedir que qui t'assetja accedeixi als teus dispositius i comptes](https://www.consumerreports.org/digital-security/shut-stalkers-out-of-your-tech/).
+- Wirecutter — [Com protegir els dispositius en situacions de violència domèstica](https://thewirecutter.com/blog/domestic-abusers-can-control-your-devices-heres-how-to-fight-back/).
+- Apple — [Guia de seguretat personal per protegir-te i mantenir les dades en privat](https://support.apple.com/en-ca/guide/personal-safety/welcome/web).
+
+---
+
+### 📰 Investiga i escriu sobre temes sensibles
+
+Aquestes recomanacions s'adrecen a periodistes i a persones que fan recerca, especialment si treballen amb testimonis o fonts confidencials. Si la teva organització o els col·lectius professionals t'ofereixen assessorament especialitzat o formació, aprofita'ls.
+
+#### Prepara't abans de començar
+
+- **Comprova si podries bloquejar o esborrar un dispositiu a distància** en cas de pèrdua o robatori. Repassa l'escenari *Què cal fer si perds un dispositiu*.
+- **Preveu intents de suplantació d'identitat per correu.** Les adreces professionals dels periodistes solen ser públiques. Acorda amb l'equip com verificareu per un altre canal els missatges inesperats.
+
+#### Protegeix les fonts
+
+- **Redueix l'ús del correu electrònic.** Fins i tot el correu amb xifratge d'extrem a extrem [deixa un rastre de metadades](https://freedom.press/training/blog/how-reporters-emails-get-got-case-studies-legal-request-hacking/).
+- **Per intercanviar missatges**, tria una aplicació amb xifratge d'extrem a extrem que conservi tan poques metadades com sigui possible. Evita els missatges directes d'X (Twitter) per a les converses confidencials.
+- **Per a les trucades de veu i de vídeo**, comprova també que el xifratge sigui d'extrem a extrem.
+- **Configura les opcions de seguretat de Signal i WhatsApp.** Consulta els articles de Martin Shelton sobre [com reforçar la seguretat de Signal](https://medium.com/@mshelton/locking-down-signal-d71678f653d3) i [com millorar la de WhatsApp](https://medium.com/@mshelton/upgrading-whatsapp-security-386c8ce496d3).
+- **Per rebre avisos anònims**, proposa a l'organització que habiliti una bústia amb [Hush Line](https://hushline.app/).
+- **Per rebre documents confidencials**, demana si l'organització pot desplegar [SecureDrop](https://securedrop.org/). Si no és viable, valora amb la font si [OnionShare](https://onionshare.org/) s'adapta al cas.
+- **Difumina les cares a les còpies de les fotos i els vídeos que publiquis.** Repassa les recomanacions de *Participa en una manifestació*.
+- Consulta la guia de Ted Han i Quinn Norton sobre [com protegir les fonts quan publiques documents sensibles](https://source.opennews.org/articles/how-protect-your-sources-when-releasing-sensitive-/).
+- Llegeix també l'article de Martin Shelton sobre [com obrir canals segurs per rebre informació confidencial](https://source.opennews.org/articles/opening-secure-channels-confidential-tips/).
+
+#### Protegeix-te
+
+- **Fes servir un número secundari** a les aplicacions de missatgeria per parlar amb les fonts.
+- Si vols obrir un canal públic per rebre informació, pots utilitzar aquest segon número. Consulta la [guia de Yael Grauer sobre l'ús de Signal amb un Chromebook i un telèfon antic](https://blog.yaelwrites.com/how-to-use-signal-without-giving-out-your-phone-number-using-a-chromebook-and-an-old-phone/). Revisa també les opcions actuals de nom d'usuari i privadesa del número de Signal.
+- **Si viatges**, repassa l'escenari *Travessa una frontera internacional*.
+- **Si cobreixes una manifestació**, revisa *Participa en una manifestació* i informa't de les proteccions específiques que puguis tenir com a periodista al lloc on treballes.
+- **Si investigues a les xarxes socials**, valora crear un compte separat amb un àlies i una adreça electrònica dedicada exclusivament a la recerca. Respecta els criteris ètics i les normes de la teva redacció o institució.
+- **Tingues present què revela l'adreça IP.** Si visites un web des de la xarxa de la redacció o de casa, qui l'administra podria deduir des d'on hi accedeixes. Valora una VPN o el [navegador Tor](https://www.torproject.org/). Si inicies sessió amb un compte identificable, el web encara pot relacionar l'activitat amb tu.
+
+#### Protegeix les dades
+
+Tingues present que, segons la jurisdicció, [un tribunal pot obligar un proveïdor com Google a lliurar dades que conserva](https://medium.com/@tinfoilpress/newsrooms-lets-talk-about-g-suite-1672a36eb235).
+
+- **Tria proveïdors de correu i emmagatzematge independents de l'organització que investigues.**
+- **Prioritza el xifratge d'extrem a extrem** i comprova quan s'aplica, sobretot si comparteixes informació amb algú que utilitza un altre servei.
+  - Correu electrònic: [Proton Mail](https://protonmail.com/) i [Tuta Mail](https://tutanota.com/).
+  - Documents i fulls de càlcul: [CryptPad](https://cryptpad.fr/).
+  - Emmagatzematge al núvol: [Tresorit](https://tresorit.com/) i [Proton Drive](https://proton.me/drive).
+- **Desa les dades sensibles en un espai xifrat** al núvol o en una unitat externa xifrada. Repassa les recomanacions del nivell 4. A GNU/Linux pots utilitzar una unitat protegida amb LUKS.
+- **Planifica la retirada dels fitxers sensibles** quan ja no els hagis de conservar. Revisa les còpies, les instantànies i l'historial de versions. Per a macOS, la guia original esmenta [CleanMyMac](https://macpaw.com/cleanmymac) i, per a Windows, [Eraser](https://sourceforge.net/projects/eraser/). En un SSD, sobreescriure un fitxer concret no garanteix que se n'eliminin totes les còpies físiques. Si cal retirar un suport amb informació confidencial, segueix el procediment de la teva organització.
+
+---
+
+### 😭 Què cal fer si perds un dispositiu
+
+Si sospites que te l'han robat, prioritza la teva seguretat. Si el localitzes en un lloc que no coneixes, evita anar-hi a recuperar-lo pel teu compte.
+
+1. **Intenta localitzar-lo i bloqueja'l a distància** des d'un dispositiu de confiança. Les opcions disponibles depenen del sistema, de la configuració prèvia i de la connexió. Si no esperes recuperar-lo, valora l'esborrament remot quan estigui disponible. Abans de confirmar-lo, comprova què passarà amb les dades i la localització.
+   - **iPhone, iPad i Mac:** consulta [Buscar d'Apple](https://support.apple.com/HT210515) i marca el dispositiu com a perdut. Si te l'han robat, mantén-lo vinculat a Buscar per conservar el bloqueig d'activació quan sigui compatible.
+   - **Android:** consulta [Find Hub de Google](https://support.google.com/accounts/answer/6160491) per localitzar, protegir o esborrar el dispositiu.
+   - **Windows:** [Cerca el meu dispositiu](https://support.microsoft.com/account-billing/find-and-lock-a-lost-windows-device-890bf25e-b8ba-d3fe-8253-e98a12f26316) permet localitzar i bloquejar l'equip. Si és un ordinador de feina, contacta de seguida amb el servei informàtic.
+   - **GNU/Linux:** comprova si havies configurat algun servei de gestió remota o si l'organització en disposa. Si no tens cap via de bloqueig remot, passa directament a protegir els comptes. El xifratge previ del disc amb LUKS ajuda a protegir les dades si l'equip estava apagat.
+2. **Tanca les sessions del dispositiu perdut.** Des d'un altre equip, entra als comptes importants i revisa els dispositius connectats. Si no pots distingir quina sessió correspon al dispositiu perdut, valora tancar les altres sessions. Consulta les instruccions de [Gmail](https://support.google.com/mail/answer/45938?#zippy=%2Cconcurrent-session-information), [Facebook](https://www.facebook.com/help/211990645501187), [Instagram](https://help.instagram.com/2761108904184084), [X (Twitter)](https://help.twitter.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps#sessions) i [Microsoft](https://support.microsoft.com/en-us/account-billing/check-the-recent-sign-in-activity-for-your-microsoft-account-5b3cfb8e-70b3-2bd6-9a56-a50177863357).
+3. **Protegeix el segon factor d'autenticació.** Abans de revocar accessos, comprova que tens codis de recuperació o un altre mètode per entrar als comptes. Si l'aplicació admet diversos dispositius, retira'n el que has perdut.
+   - **Ente Auth:** a `Configuració → Seguretat → Sessions actives`, selecciona la sessió corresponent i tanca-la.
+   - **Authy:** segueix les [instruccions per gestionar els dispositius](https://help.twilio.com/articles/19753662574363).
+   - Si algú pot tenir accés als codis desats localment, torna a configurar el segon factor als comptes afectats. Tancar la sessió de sincronització pot no invalidar els codis que ja es generen al dispositiu.
+4. **Revoca l'accés al gestor de contrasenyes.**
+   - **1Password:** obre el perfil i busca `Gestiona els comptes → Comptes → [compte] → Dispositius i navegadors de confiança`. Retira l'autorització al dispositiu perdut.
+   - **Bitwarden:** a la configuració del compte, busca l'opció de retirar l'autorització a les sessions.
+5. **Si algú pot utilitzar els teus comptes, canvia'n les contrasenyes.** Prioritza el correu de recuperació, la banca i les xarxes socials. Avisa l'entitat bancària si detectes operacions que no reconeixes.
+6. **Contacta amb l'operador perquè bloquegi la SIM i te'n faciliti una de nova.** Si creus que simplement t'has deixat el mòbil en algun lloc i és segur fer-ho, pots provar de trucar-hi abans. Si sospites d'un robatori, no retardis el bloqueig.
+7. **Si recuperes el dispositiu i sospites que l'han manipulat**, valora si has de conservar proves abans de restablir-lo. Si escau, restableix-lo de fàbrica o reinstal·la el sistema i recupera les dades d'una còpia de confiança.
+8. **Si les autoritats et retenen el dispositiu en una frontera**, demana un justificant de la retenció. La disponibilitat depèn de la jurisdicció. Consulta, per exemple, aquesta [guia sobre els controls fronterers al Canadà](https://bccla.org/wp-content/uploads/2018/10/Electronic-Devices-Privacy-Handbook-BCCLA_2.0.pdf).
+
+---
+
+### 👾 Esbrina si algú ha accedit al teu dispositiu sense permís
+
+Un compte obert en un altre equip i un dispositiu infectat són problemes diferents. **Un consum elevat de bateria o un procés desconegut, per si sols, no demostren que algú t'espiï.** Si sospites que et vigila algú proper, llegeix primer *Actua davant del programari d'assetjament i espionatge*.
+
+#### Revisa els comptes i els dispositius
+
+- **Des d'un equip de confiança, revisa les sessions obertes** a [Gmail](https://support.google.com/mail/answer/45938?#zippy=%2Cconcurrent-session-information), [Facebook](https://www.facebook.com/help/211990645501187), [Instagram](https://help.instagram.com/2761108904184084), [X (Twitter)](https://help.twitter.com/en/managing-your-account/connect-or-revoke-access-to-third-party-apps#sessions) i [Microsoft](https://support.microsoft.com/en-us/account-billing/check-the-recent-sign-in-activity-for-your-microsoft-account-5b3cfb8e-70b3-2bd6-9a56-a50177863357). Compara els dispositius i els horaris amb la teva activitat. Anota les sessions que no reconeguis.
+- **A l'ordinador**, comprova quins processos consumeixen molta CPU o memòria de manera sostinguda. Investiga a quin programa pertanyen abans d'aturar-los o eliminar res.
+  - **macOS:** obre el *Monitor d'Activitat*.
+  - **Windows:** obre el *Gestor de tasques*. Per veure'n més detalls, pots fer servir *Process Explorer*, de Microsoft.
+  - **GNU/Linux:** utilitza el *Monitor del sistema* del GNOME o de KDE Plasma, o el *Gestor de tasques* d'Xfce. En un terminal, pots executar `top` per consultar els processos actius i prémer `q` per sortir-ne. Compara el consum quan l'equip està en repòs i quan tens obertes les aplicacions habituals.
+- **Al telèfon**, busca aplicacions amb un consum de bateria o de dades molt superior a l'habitual. Comprova a quin període corresponen les xifres.
+  - **iPhone:** consulta `Configuració → Bateria` i `Configuració → Dades mòbils`. Revisa el consum de cada aplicació.
+  - **Android:** consulta `Configuració → Bateria → Ús de la bateria`. A `Xarxa i Internet`, revisa l'ús de dades per aplicació tant a la SIM com a les xarxes Wi-Fi. Els menús varien segons el fabricant.
+- **A l'iPhone**, ves a `Configuració → General → VPN i gestió de dispositius` i revisa els perfils instal·lats. Si és un dispositiu de feina o d'estudis, consulta l'equip informàtic abans de retirar un perfil que no reconeguis.
+
+#### Valora si necessites eines addicionals
+
+Aquestes eines tenen funcions diferents. Tria'n una segons el que vulguis investigar i comprova quins permisos necessita. Si tractes informació confidencial, consulta un especialista abans de compartir registres o captures de trànsit.
+
+- [Charles Proxy](https://www.charlesproxy.com/), per a Windows, macOS i GNU/Linux, permet analitzar trànsit web.
+- [GlassWire](https://www.glasswire.com/), per a Windows i Android, ajuda a revisar l'activitat de xarxa.
+- [Little Snitch](https://www.obdev.at/index.html), per a macOS, permet controlar les connexions de les aplicacions.
+- Les [eines d'Objective-See](https://objective-see.org/index.html) permeten examinar diferents aspectes de la seguretat de macOS.
+- [iVerify](https://iverify.io/products/basic) ofereix comprovacions de seguretat per a iOS i Android.
+
+Si et preocupa que algú entri físicament en un espai privat, la guia original esmenta l'ús d'un mòbil de reserva amb [Alfred](https://alfred.camera/) per a iOS i Android o [Haven](https://guardianproject.info/apps/org.havenapp.main/) per a Android. Abans de reutilitzar un telèfon com a càmera, comprova si encara rep actualitzacions, qui podria accedir als enregistraments i com protegiràs la privadesa de les persones que comparteixen l'espai.
+
+#### Si sospites d'un atac dirigit especialment sofisticat
+
+A l'iPhone o l'iPad, el [mode d'aïllament d'Apple](https://support.apple.com/en-us/HT212650) restringeix determinades connexions, fitxers adjunts i funcions per reduir l'exposició a atacs dirigits. Revisa les limitacions abans d'activar-lo a `Configuració → Privadesa i seguretat → Mode d'aïllament → Activa el mode d'aïllament`. Aquesta mesura no determina si el dispositiu està infectat ni elimina una possible infecció.
+
+Si necessites una anàlisi especialitzada, anota què has observat i quan. Demana ajuda des d'un altre dispositiu abans d'esborrar dades o reinstal·lar el sistema.
+
+---
+
+### 😣 Demana ajuda en cas d'emergència
+
+**Si hi ha perill immediat per a algú, truca als serveis d'emergència. A Catalunya i a la resta de la Unió Europea pots trucar al [112](https://112.gencat.cat/).** Si sospites que algú controla el teu telèfon, utilitza un altre dispositiu segur sempre que això no retardi l'ajuda.
+
+#### Línies d'ajuda i serveis d'assistència
+
+- **Per a consultes de ciberseguretat a Espanya**, pots trucar al [017 d'INCIBE](https://www.incibe.es/linea-de-ayuda-en-ciberseguridad). Si vius en un altre país, busca serveis locals de seguretat digital, associacions d'internautes i entitats que ofereixin assessorament.
+- **Si pateixes violència masclista o de gènere**, consulta el [directori internacional de Chayn](https://www.chayn.co/global-directory), els [recursos d'ajuda directa de la Coalition Against Stalkerware](https://stopstalkerware.org/resources/) i la [llista internacional de serveis de suport d'eSafety](https://www.esafety.gov.au/key-topics/image-based-abuse/getting-help-outside-australia).
+- **Si formes part d'una entitat de la societat civil**, el Security Lab d'Amnistia Internacional manté un [directori de línies d'ajuda i serveis especialitzats en seguretat digital](https://securitylab.amnesty.org/digital-resources/).
+
+#### Si algú ha pres el control dels teus comptes
+
+Des d'un dispositiu de confiança, entra directament al servei afectat i inicia el procés de recuperació. Si també has perdut l'accés al correu que utilitzes per recuperar altres comptes, comença per aquest. Consulta les [instruccions de Consumer Reports per recuperar el control dels comptes](https://securityplanner.consumerreports.org/tool/regain-control-of-hacked-accounts).
+
+#### Si has patit una estafa, un frau en línia o un atac de programari de segrest (*ransomware*)
+
+Si has fet un pagament o has facilitat dades bancàries, contacta de seguida amb el banc o amb el servei de pagament per un canal oficial. Conserva els missatges i els justificants. Si un programa està xifrant els fitxers de l'equip, desconnecta'l de la xarxa i demana assistència. Si és un dispositiu de feina, avisa immediatament el servei informàtic.
+
+Consulta la [guia de Microsoft sobre el programari de segrest](https://support.microsoft.com/en-us/windows/protect-your-pc-from-ransomware-08ed68a7-939f-726c-7e84-a72ba92c01c3) i els recursos d'ajuda i denúncia del teu país. A Espanya, el 017 et pot orientar sobre els passos següents.
+
+#### Si necessites enviar informació a periodistes de manera segura
+
+[Drop a News Tip](https://docs.google.com/spreadsheets/d/e/2PACX-1vSRFKbJUtFQ55uB5NSaIgxUwQM8qRGMwLyybDWhqmqbCba_zaeDo5L7i3yJv8vb_Q_VqRvIwOcRKDeJ/pubhtml) recull mitjans de comunicació de diferents països que accepten informació mitjançant SecureDrop o aplicacions de missatgeria amb xifratge d'extrem a extrem. Abans d'enviar res, confirma el canal de contacte al web oficial del mitjà i revisa l'escenari *Investiga i escriu sobre temes sensibles*.
+
+---
+
