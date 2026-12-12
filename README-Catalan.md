@@ -704,3 +704,275 @@ Per a llocs i serveis que utilitzen el correu electrònic com a identificador pr
 
 Tot i que facis servir aquests serveis, els tribunals poden obligar les empreses a lliurar informació sobre tu. Si et trobes en una situació d'alt risc, potser hauràs d'aplicar totes aquestes mesures i prendre'n d'altres. En trobaràs un exemple a [Com crear una identitat en línia](https://geminiimatt.medium.com/creating-an-online-persona-deb4cd8c7f46), de Matt Mitchell.
 
+---
+
+### 🗃️ Fes còpies de seguretat de les teves dades
+
+Si perds un dispositiu o algú hi accedeix sense permís, una còpia recent et pot estalviar la pèrdua de fotos, documents i altres dades. **Comprova que pots recuperar els fitxers abans de necessitar-los.**
+
+#### Còpies de seguretat del telèfon o la tauleta
+
+##### iPhone i iPad
+
+Pots combinar dues opcions. Consulta les [instruccions d'Apple](https://support.apple.com/en-ca/guide/iphone/iph3ecf67d29/ios) per configurar-les.
+
+- **A l'iCloud:** activa la còpia automàtica. Si no tens prou espai gratuït, pots ampliar-lo amb iCloud+ 💰. Segueix [aquests passos](https://support.apple.com/en-us/108756) per activar la protecció avançada de dades, que amplia el xifratge d'extrem a extrem a les còpies de seguretat. Abans, configura un mètode de recuperació del compte.
+- **A l'ordinador:** connecta-hi el dispositiu amb un cable. Si tens prou espai al disc, pots fer la còpia manualment sense cap cost addicional. Marca `Xifra la còpia de seguretat local` i desa la contrasenya en un lloc segur. La necessitaràs per restaurar la còpia.
+
+##### Android
+
+- **Al compte de Google:** segueix les [instruccions de Google](https://support.google.com/android/answer/2819582) per activar la còpia automàtica amb Google One i consultar quines dades inclou. Si superes l'espai disponible, pot ser que necessitis un pla de pagament 💰. Algunes dades tenen una capa addicional de xifratge vinculada al PIN, al patró o a la contrasenya de bloqueig del dispositiu.
+- **A l'ordinador:** connecta-hi el telèfon amb un cable USB i selecciona l'opció de transferir fitxers. Pots copiar-hi fotos i documents, però això no inclou necessàriament les dades de les aplicacions ni la configuració del telèfon.
+
+Revisa per separat les aplicacions que més t'importen. Algunes, com les de missatgeria, tenen un sistema de còpies propi.
+
+#### Còpies de seguretat de l'ordinador en una unitat externa
+
+##### macOS
+
+Amb *Time Machine* pots fer còpies automàtiques en una unitat externa i recuperar versions anteriors dels fitxers. Segueix les [instruccions d'Apple](https://support.apple.com/104984) i activa l'opció de xifrar les còpies.
+
+##### Windows
+
+L'[Historial de fitxers](https://support.microsoft.com/windows/backup-and-restore-with-file-history-7bf065bf-f1ea-0a78-c1cf-7dcf51cc8bfc) desa automàticament còpies de les carpetes incloses a les biblioteques de Windows. Comprova que hi siguin totes les que necessites. Per xifrar la unitat externa, consulta les [instruccions de BitLocker](https://support.microsoft.com/en-us/windows/bitlocker-drive-encryption-76b92ac9-1040-48d6-9f5f-d14b3c5fa178). Si la teva edició de Windows no permet activar BitLocker, combinar VeraCrypt amb l'Historial de fitxers és més complex. Aquí tens [un exemple de configuració](https://usercomp.com/news/1480091/veracrypt-drive-for-win-11-file-history).
+
+##### GNU/Linux
+
+A Debian, Ubuntu, Linux Mint, Fedora, openSUSE, Arch Linux i altres distribucions pots fer servir [Pika Backup](https://apps.gnome.org/app/org.gnome.World.PikaBackup/). El trobaràs al gestor de programari si hi tens configurat Flathub. També el pots utilitzar amb KDE Plasma, Cinnamon o Xfce.
+
+1. Connecta una unitat externa i crea una configuració de còpia nova. Tria una carpeta de la unitat com a destinació.
+2. Activa el xifratge i desa la contrasenya en un lloc segur, separat de la unitat.
+3. Revisa les carpetes incloses i les exclusions. Comprova especialment si tens fitxers fora de la carpeta personal.
+4. Fes la primera còpia i programa les següents. La unitat ha d'estar disponible quan es faci la còpia.
+5. Obre l'arxiu de còpia, recupera un document en una altra carpeta i comprova que el pots obrir. Quan acabis, expulsa la unitat de manera segura.
+
+**Pika Backup protegeix els fitxers personals.** Si també utilitzes Timeshift o Snapper per recuperar l'estat del sistema, comprova què inclouen les instantànies. Les que desis al mateix disc es poden perdre si el disc falla.
+
+#### Còpies de seguretat de l'ordinador al núvol
+
+Una unitat externa sol ser més econòmica. Una còpia addicional al núvol 💰 et pot ajudar si perds alhora l'ordinador i la unitat.
+
+- Per fer còpies de molts fitxers de l'ordinador, valora [Arq](https://www.arqbackup.com/), [Backblaze](https://www.backblaze.com/) o [IDrive](https://www.idrive.com). Comprova la compatibilitat amb el teu sistema operatiu i les opcions de xifratge abans de contractar el servei. A Backblaze i IDrive, busca l'opció de clau de xifratge privada (*private encryption key*) i revisa com es fa la restauració.
+- Per a carpetes o fitxers concrets, valora [Tresorit](https://tresorit.com/) o [Proton Drive](https://proton.me/drive). Si sincronitzes carpetes, comprova durant quant de temps pots recuperar els fitxers esborrats. Una supressió també es pot sincronitzar.
+
+---
+
+### ✊🏾 Participa en una manifestació
+
+Les precaucions que et convenen depenen de la teva situació i del lloc on siguis. Aquí ens centrem en recomanacions generals de seguretat digital.
+
+#### Abans de sortir
+
+##### Protegeix les comunicacions
+
+- **Fes servir una aplicació de missatgeria amb xifratge d'extrem a extrem i activa els missatges temporals.** Repassa l'apartat de missatgeria del nivell 4.
+- **Torna a comprovar les opcions de privadesa** de cada aplicació.
+- **Amaga el contingut de les notificacions a la pantalla de bloqueig.** Els noms dels menús poden variar segons la versió i el fabricant.
+  - **iOS:** ves a `Configuració → Notificacions → Mostra les previsualitzacions` i tria que només es mostrin quan el telèfon estigui desbloquejat.
+  - **Android:** a `Configuració → Notificacions → Notificacions a la pantalla de bloqueig`, amaga el contingut sensible.
+- Apaga el telèfon i torna'l a engegar per reiniciar les aplicacions i alliberar memòria temporal.
+
+##### Limita el registre de la ubicació
+
+**Desactivar l'historial i esborrar les dades anteriors són dues accions diferents.** Abans d'esborrar res, comprova si necessitaràs conservar alguna dada.
+
+- **iPhone:** a `Configuració → Privadesa i seguretat → Localització → Serveis del sistema`, busca els llocs significatius. Pots desactivar-ne el registre i esborrar-ne l'historial.
+- **Android i Google Maps:** toca la foto de perfil a Google Maps i obre la [cronologia](https://support.google.com/maps/answer/6258979). Revisa si està activada i tria si vols eliminar un període concret o tot l'historial. Revisa també l'activitat al web i en aplicacions del compte de Google, que es gestiona per separat.
+- **Si no necessites la ubicació durant una estona**, pots desactivar-la a `Configuració → Privadesa i seguretat → Localització` a l'iPhone o a `Configuració → Ubicació` a Android. Tingues en compte com afectarà la navegació i les aplicacions que facis servir per tornar a casa.
+
+##### Revisa la connexió a les xarxes 2G
+
+La connexió a la xarxa mòbil pot revelar una ubicació aproximada encara que hagis desactivat la localització. Les estacions base falses, també anomenades *IMSI catchers*, poden captar identificadors de la SIM. Desactivar el 2G redueix l'exposició a alguns riscos, però no impedeix tota localització.
+
+- **Android:** a `Configuració → Xarxa i Internet → Targetes SIM → [operador]`, desactiva `Permet 2G` si l'opció està disponible. Si no hi apareix, consulta el fabricant abans de modificar el tipus de xarxa preferit. Pots consultar aquesta [comparació dels estàndards de telefonia mòbil](https://en.wikipedia.org/wiki/Comparison_of_mobile_phone_standards) per interpretar les sigles.
+- **iPhone:** el [mode d'aïllament](https://support.apple.com/105120), a `Configuració → Privadesa i seguretat`, restringeix diverses funcions, entre les quals hi ha la connexió 2G en versions compatibles. Està pensat per a situacions d'alt risc. Revisa les limitacions abans d'activar-lo i valora després si encara el necessites.
+
+##### Revisa què portes al telèfon
+
+- Repassa les fotos, les converses i les notes que contenen dades sensibles teves o d'altres persones. Conserva una còpia segura del que necessitis abans d'eliminar res. Consulta també l'escenari *Fes neteja de missatges i dades antics*.
+- Limita les dades accessibles des del dispositiu. Pots tancar la sessió dels comptes que no necessitis o desinstal·lar temporalment algunes aplicacions. Comprova abans que podràs tornar-hi a accedir. Si et va bé, apunta en un paper què has canviat, deixa'l a casa i reinicia el telèfon.
+
+##### Altres preparatius
+
+- Deixa escrit un missatge per a una persona de confiança o un servei d'assistència jurídica. Així el podràs enviar de seguida en cas de detenció o d'emergència.
+- Porta el número de contacte fora del mòbil. Per exemple, te'l pots escriure al braç amb un retolador permanent.
+- Carrega del tot el telèfon i porta una bateria externa.
+- Si fas servir l'empremta o el reconeixement facial, valora desactivar-los abans de sortir. Comprova que recordes el codi. Les normes sobre l'accés forçós als dispositius varien segons la jurisdicció.
+- Si et preocupa que et reconeguin en imatges, tingues present que la roba, els tatuatges i altres trets visibles et poden identificar. Una mascareta que només cobreix el nas i la boca no garanteix l'anonimat. Abans de cobrir-te la cara, informa't de la normativa local.
+
+##### Per què en general desaconsellem els telèfons d'un sol ús?
+
+Un telèfon d'un sol ús (*burner phone*) és un mòbil amb una SIM que es compra per fer-lo servir durant poc temps. La idea és limitar les dades que et vinculen al dispositiu i les que hi trobaria algú que te'l prengués. A la pràctica, hi ha inconvenients.
+
+- Comprar el telèfon i la SIM i configurar comptes nous requereix temps i diners.
+- El lloc on l'actives i les persones amb qui et comuniques poden revelar qui ets.
+- Portar un telèfon d'un sol ús pot despertar sospites.
+
+En molts casos és més viable limitar la informació que fas pública. Repassa l'escenari anterior sobre com protegir la teva identitat en cites, esdeveniments i activitats col·lectives.
+
+##### Et convé tenir un segon telèfon?
+
+Un segon telèfon es pot reutilitzar en diferents ocasions. Hi pots tenir només les dades imprescindibles, sense comptes personals de correu o xarxes socials, fotos familiars ni grups d'amistats.
+
+Cal mantenir-lo, actualitzar-lo i assumir-ne el cost. A més, si també portes el mòbil habitual, continues exposant les dades que hi tens. Això en limita la utilitat si decideixes participar en una activitat quan ja ets fora de casa.
+
+Per a la majoria de persones és més pràctic protegir bé el telèfon habitual i revisar què hi guarden. Valora un segon dispositiu si tens temps i recursos per mantenir-lo.
+
+#### Durant la manifestació
+
+Si creus que et poden detenir o prendre el telèfon de manera imminent, valora apagar-lo si ho pots fer amb seguretat. En un dispositiu xifrat, després de reiniciar-lo cal introduir el codi per accedir a les dades protegides.
+
+##### Respecta la privadesa quan facis fotos o enregistris vídeos
+
+- Evita captar cares. Pots fotografiar la gent d'esquena, tot i que la roba o altres detalls també poden identificar-la. Si és imprescindible documentar un incident, diferencia l'original de la còpia que faràs pública.
+- **Abans de publicar res, difumina les cares a la còpia** i revisa el resultat, fotograma a fotograma si cal. Al mòbil pots fer servir [l'eina de Signal](https://signal.org/blog/blur-tools). A l'ordinador tens [Image Scrubber](https://everestpipkin.github.io/image-scrubber/), d'Everest Pipkin, per a fotografies i [l'eina de YouTube](https://support.google.com/youtube/answer/9057652?hl=en) per a vídeos.
+- **Elimina les metadades d'ubicació de la còpia que comparteixis.** A l'ordinador pots utilitzar [Image Scrubber](https://everestpipkin.github.io/image-scrubber/) per a les fotos. A l'iPhone pots compartir una captura de pantalla després de revisar què hi apareix. A Android tens [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif). Comprova el fitxer final abans d'enviar-lo.
+
+##### Ajuda a localitzar les dades mèdiques d'emergència
+
+Si algú perd el coneixement, demana ajuda immediatament i truca al número local d'emergències (112 a la Unió Europea). Segueix les instruccions que et donin. **No retardis la trucada per buscar dades mèdiques.**
+
+Si pots ajudar els serveis d'emergència, comprova si la persona porta una polsera, una placa, un penjoll o una targeta amb un contacte d'emergència o un codi QR. Si ha configurat la informació mèdica al mòbil, pot estar disponible sense desbloquejar-lo.
+
+- **iPhone:** a la pantalla del codi, toca `Emergència → Dades mèdiques`.
+- **Android:** a la pantalla de bloqueig, busca `Emergència` i, si hi apareix, l'opció d'informació mèdica.
+
+---
+
+### 🫶🏾 Organitza un grup de suport mutu
+
+En un grup de suport mutu coincideixen persones amb experiències i coneixements de seguretat digital molt diferents. Si algú comparteix un document per error o perd el telèfon, pots limitar les conseqüències amb algunes decisions prèvies.
+
+- **Limita les dades que et permeten identificar dins del grup.** Pots fer servir un sobrenom o només el nom de pila si és habitual on vius. Com a imatge de perfil, tria un dibuix o una foto d'un animal en lloc d'una foto teva.
+- **Decideix qui necessita accés a cada dada privada**, com ara els contactes de les persones ateses o les contrasenyes compartides.
+  - Crea grups de permisos segons els projectes i les responsabilitats de cada persona. Revisa els accessos quan algú canviï de tasca o deixi el grup.
+  - Separa la informació en documents amb permisos diferents. Per exemple, qui prepara els lots d'aliments pot necessitar saber quants en calen, però no les adreces de les famílies.
+  - Encarrega la gestió dels documents a una o dues persones que coneguin bé les pràctiques de seguretat digital. En concentracions de risc, procura que puguin donar suport des de casa.
+- **Reserva el correu electrònic per donar d'alta els comptes.** Per a les converses internes, tria un canal més privat. Els correus generen metadades i sovint queden desats durant anys en diverses bústies.
+- **Si el grup es reuneix en un espai públic**, repassa les recomanacions de l'escenari *Participa en una manifestació*.
+- **Si la teva tasca et dona visibilitat pública**, per exemple en entrevistes o al carrer, valora demanar que retirin la teva foto i el nom complet dels webs de la feina o del centre educatiu. Això pot reduir el risc que algú els assetgi per la teva vinculació amb el grup.
+
+#### Tria una aplicació de missatgeria per a grups privats
+
+De vegades cal trobar un equilibri entre la seguretat de l'aplicació i la facilitat amb què tothom la pot fer servir. **Tria una aplicació que admeti missatges temporals i activa'ls.** Acorda amb el grup quant de temps han de durar. Recorda que qualsevol participant pot copiar-los o fer-ne una captura abans que desapareguin.
+
+**[Signal](https://www.signal.org/)**
+
+- ✅ Les converses de grup tenen xifratge d'extrem a extrem i admeten trucades de veu i de vídeo.
+- ✅ Per defecte, només veuen el teu número les persones que ja el tenen desat. A `Configuració → Privadesa → Número de telèfon`, pots triar `Ningú` tant per a qui el pot veure com per a qui et pot trobar pel número. Això no esborra el número de les agendes dels altres.
+- ❌ Si esborres el xat del teu dispositiu, no desapareix dels dispositius de la resta del grup.
+- Per activar els missatges temporals, toca el nom del grup a la part superior del xat i selecciona `Missatges temporals`.
+- Si has creat el grup, revisa els `Permisos` i decideix si tothom pot afegir membres o si només ho poden fer les persones administradores.
+
+**[Wire](https://app.wire.com/auth/#/)**
+
+- ✅ Les converses de grup tenen xifratge d'extrem a extrem. Et pots identificar amb un nom d'usuari i tens opcions per suprimir converses de grup.
+- ❌ Les trucades de veu i de vídeo en grup poden requerir un pla de pagament.
+- Per enviar missatges temporals, toca la icona del temporitzador ⏱ a la part inferior de la conversa.
+
+**[Telegram](https://telegram.org/)**
+
+No el recomanem per a converses privades de grup, però és molt popular. Si el grup ja el fa servir, revisa aquestes opcions.
+
+- ❌ Els xats de grup no tenen xifratge d'extrem a extrem. Les opcions per amagar el número i activar la supressió automàtica poden ser difícils de trobar.
+- A `Configuració → Privadesa i seguretat → Número de telèfon`, tria `Ningú` per a qui pot veure el número i `Els meus contactes` per a qui et pot trobar pel número.
+- Per activar la supressió automàtica, toca el nom del grup, obre el menú dels tres punts i busca `Supressió automàtica`. Pot ser que necessitis permisos d'administració.
+
+**WhatsApp**
+
+Tot i que les converses de grup tenen xifratge d'extrem a extrem, desaconsellem WhatsApp per a aquest ús.
+
+- ❌ Si permets l'accés als contactes, l'aplicació pot compartir informació de l'agenda amb Meta. El xifratge del contingut tampoc no protegeix totes les metadades de les converses.
+- ❌ Als grups ordinaris, els altres participants poden veure el teu número.
+- ❌ Segons la configuració, les fotos i els vídeos es poden descarregar automàticament.
+- ❌ El xifratge d'extrem a extrem de les còpies de seguretat s'ha de configurar per separat.
+
+##### Difon avisos i novetats
+
+Molts grups publiquen les novetats a Instagram o X (Twitter). Si prefereixes enviar avisos sense comentaris ni respostes, pots crear un canal de [Telegram](https://telegram.org/), públic i fàcil de trobar o privat i accessible per invitació. Les persones subscrites reben les publicacions directament al canal.
+
+Per a una comunitat de fins a mil persones, també pots configurar un grup de [Signal](https://www.signal.org/) perquè només hi escrigui l'equip administrador.
+
+1. Toca el nom o la imatge del grup i ves a `Permisos → Envia missatges → Només els administradors`.
+2. Si vols facilitar les altes, activa l'enllaç del grup. Valora exigir l'aprovació de cada sol·licitud i desactivar l'enllaç quan acabi el període d'inscripció.
+
+##### Acull nous membres en un espai obert
+
+Quan el grup creix, pot ser útil tenir diverses sales de conversa en un mateix espai. [Slack](https://slack.com/), [Mattermost](https://mattermost.com/) i [Discord](https://discord.com/) ho permeten. Reserva aquests espais per a la difusió pública o per a converses que podries compartir amb un públic ampli. Mantén les dades privades dels membres i de les persones ateses en canals amb accés restringit.
+
+##### Organitza videotrucades
+
+No totes les aplicacions ofereixen xifratge d'extrem a extrem per a les videotrucades de grup. Fins i tot les que en tenen poden recollir metadades.
+
+- **Per a grups de fins a deu persones**, recomanem [Signal](https://www.signal.org/). Les trucades estan xifrades d'extrem a extrem, però la qualitat es pot ressentir si la connexió és lenta. Consulta els [requisits i el límit de participants](https://support.signal.org/hc/en-us/articles/360052977792-Group-Video-Calling) abans d'organitzar una reunió més gran.
+- **Per a grups més grans**, si tens experiència en administració de sistemes, pots allotjar [BigBlueButton](https://bigbluebutton.org/) o [Jitsi](https://jitsi.org/) en un servidor propi. Acorda amb el grup qui hi tindrà accés i quan s'esborraran els registres i els enregistraments. Gestionar el servidor no substitueix el xifratge.
+- Si no disposes d'aquests recursos, pots valorar [Zoom](https://zoom.us/) o [Google Meet](https://meet.google.com/). Tots dos serveis recullen metadades i qui organitza la reunió necessita un compte. A Zoom, revisa com funciona el [xifratge d'extrem a extrem](https://support.zoom.us/hc/en-us/articles/360048660871-End-to-end-E2E-encryption-for-meetings) i tingues presents els [antecedents de problemes de seguretat](https://www.tomsguide.com/news/zoom-security-privacy-woes).
+
+##### Tria eines de treball col·laboratiu
+
+Google Workspace és molt conegut i funciona bé en dispositius mòbils. Algunes alternatives de codi obert permeten treballar amb menys dades personals. Abans de triar, comprova que tothom pugui accedir a les eines des del dispositiu que fa servir habitualment.
+
+###### 1. Utilitza Google Workspace amb més privadesa
+
+Quan treballes amb Documents, Fulls de càlcul o Drive, tingues presents tres limitacions.
+
+1. Les persones que obren un fitxer poden veure el nom, la foto i l'adreça electrònica del compte que l'ha creat.
+2. L'historial d'activitat pot identificar qui ha fet cada canvi.
+3. En una configuració ordinària, el contingut no té xifratge d'extrem a extrem.
+
+Per reduir l'exposició de dades personals, pots prendre aquestes mesures.
+
+- **Si el document és intern**, comparteix-lo només amb les persones que el necessiten i dona'ls permís de lectura si no l'han d'editar.
+- **Només si el contingut és públic**, pots crear una versió de lectura des de l'ordinador amb `Fitxer → Comparteix → Publica al web`. Aquesta vista pot evitar mostrar el perfil de l'autor, però [publicar al web](https://support.google.com/docs/answer/183965) pot fer que qualsevol persona accedeixi al contingut. Revisa també si els canvis posteriors es publicaran automàticament.
+- Crea un compte separat per al grup i utilitza un pseudònim quan sigui possible. Si canvies el nom del perfil personal, el canvi també es pot reflectir a Gmail i a altres serveis de Google.
+- Si el document permet editar sense iniciar sessió, obre'l en una finestra privada i comprova que no hi tens cap compte connectat. Si hi inicies sessió, les modificacions es poden vincular al compte.
+
+###### 2. Treballa amb alternatives de codi obert
+
+- **[Riseup Pad](https://pad.riseup.net/)** permet editar textos al navegador sense crear cap compte. Qualsevol persona amb l'enllaç pot modificar o esborrar el contingut. Els documents s'eliminen després de 60 dies d'inactivitat i tenen una durada màxima d'un any. Desa'n còpies si els necessitaràs més endavant.
+- **[CryptPad](https://cryptpad.fr/)** permet editar textos, fulls de càlcul i presentacions al navegador amb xifratge d'extrem a extrem. En alguns dispositius mòbils els documents poden trigar a carregar-se.
+- **[CryptDrive](https://cryptpad.fr/drive/) i [Proton Drive](https://proton.me/drive)** permeten desar fitxers i carpetes al núvol, compartir-los amb un enllaç i actualitzar-los després. Abans de difondre l'enllaç, obre'l sense iniciar sessió i comprova quines dades del perfil mostra. Encara que els destinataris no vegin el teu nom o correu, el servei pot vincular l'activitat al compte. Comprova l'espai disponible al pla gratuït.
+
+---
+
+### 🩸 Accedeix a serveis de salut reproductiva amb privadesa
+
+En alguns llocs, buscar i rebre l'atenció que necessites et pot exposar a pressions o riscos. Tria les mesures que s'adaptin a la teva situació i que et permetin rebre assistència i mantenir el contacte amb el centre sanitari.
+
+#### Busca informació
+
+- **Per consultar informació de salut, pots fer servir el [navegador Tor](https://www.torproject.org/download/).** Evita iniciar sessió si no és necessari. Si t'identifiques, el servei pot relacionar la consulta amb el teu compte. Si tens un iPhone, tingues present que no hi ha una versió oficial del navegador Tor per a iOS. Pots utilitzar-lo en un ordinador de confiança.
+- **Si necessites iniciar sessió, pensa quines dades quedaran registrades.**
+  - Una xarxa privada virtual (VPN) limita el que el teu proveïdor d'Internet pot saber sobre els webs que visites. Cal que confiïs en el proveïdor de la VPN, i el web on t'identifiques continua sabent quin compte fas servir.
+    - Opcions de pagament 💰: [Mullvad](https://mullvad.net) i [IVPN](https://www.ivpn.net/).
+    - Opció gratuïta per a un dispositiu: [Proton VPN](https://protonvpn.com/free-vpn).
+  - Obre una finestra privada o d'incògnit. Tanca totes les finestres privades quan acabis perquè el navegador no conservi l'historial local de la sessió. Les descàrregues i els marcadors poden quedar al dispositiu. També pots reservar un altre navegador per a aquestes consultes i fer-lo servir sempre en mode privat.
+- **Abans de compartir informació, valora qui la necessita.** Si l'has d'enviar, tria una aplicació amb xifratge d'extrem a extrem i missatges temporals.
+
+#### Parla'n amb persones de confiança
+
+Fes servir una de les aplicacions recomanades a *Utilitza aplicacions amb xifratge d'extrem a extrem*, al nivell 4. Activa els missatges temporals i evita el correu ordinari i altres canals que deixin còpies duradores de la conversa.
+
+#### Fes el seguiment del cicle menstrual
+
+**Pots fer servir paper i llapis o una aplicació que desi les dades al dispositiu**, com ara [Euki](https://eukiapp.com/) o [drip](https://dripapp.org/). Pensa qui té accés al lloc on guardes el registre o al dispositiu que fas servir.
+
+Si utilitzes les còpies de seguretat de l'iCloud i prefereixes que les dades de l'aplicació no s'hi incloguin, ves a `Configuració → [el teu nom] → iCloud → Gestiona l'emmagatzematge → Còpies de seguretat → [dispositiu]` i desactiva l'aplicació corresponent. Tingues present que, si perds el telèfon, potser no podràs recuperar aquestes dades.
+
+#### Contacta amb un centre sanitari
+
+- **Pregunta quines dades necessiten.** Per a una consulta informativa, potser pots utilitzar un sobrenom. Per rebre assistència, facilita les dades necessàries perquè et puguin identificar i atendre correctament.
+- **Acorda com et poden contactar de manera segura.** Pots donar un número secundari amb una altra SIM o un número virtual. Comprova que hi puguis rebre les trucades del centre i revisa la política de privadesa del proveïdor i la jurisdicció on opera. A l'escenari sobre com protegir la identitat en cites i esdeveniments trobaràs una llista de serveis de números virtuals.
+- **Si cal fer servir el correu, valora crear un compte específic** amb [Proton Mail](https://protonmail.com/) o [Tuta Mail](https://tutanota.com/). Comprova si el centre pot rebre i respondre missatges xifrats d'extrem a extrem. Quan escrius a un altre servei, pot caldre protegir el missatge amb una contrasenya acordada per un altre canal.
+- **Si et preocupa què apareixerà a l'extracte bancari**, pregunta al centre quines formes de pagament accepta. Segons el lloc, pots pagar en efectiu, amb una targeta de prepagament adquirida en efectiu o, als Estats Units, amb una targeta virtual de [Privacy](https://privacy.com/). El mètode de pagament no elimina els registres del centre.
+
+#### Desplaça't al centre sanitari
+
+Si creus que el trajecte comporta riscos, revisa l'apartat *Participa en una manifestació*, especialment les recomanacions sobre ubicació i notificacions. Si et planteges deixar el telèfon a casa o a l'allotjament durant el darrer tram, assegura't abans que podràs arribar al centre, tornar i demanar ajuda si et cal.
+
+#### Més informació per a les persones que viuen als Estats Units
+
+- Kendra Albert, Maggie Delano i Emma Weil, [*Okay, Fine, Let’s Talk About Period Tracking: The Detailed Explainer*](https://medium.com/@maggied/okay-fine-lets-talk-about-period-tracking-the-detailed-explainer-2f45112eebb4), una anàlisi detallada sobre el seguiment del cicle menstrual (en anglès).
+
+---
+
