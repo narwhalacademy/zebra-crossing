@@ -1335,6 +1335,7 @@ You might not need to delete your entire account, but consider deleting (or maki
 - Look through your profile and manually delete posts. Tap the three dots in the upper-right corner of a photo or video.
 - If you need to bulk-delete posts:
   - From the mobile app, go to `Settings and activity → Your activity → Photos and videos → Posts`, `Reels` or `Videos → Select` and then choose either `Archive` or `Delete.`
+  - For a whole account (posts, likes, comments, story replies or DM threads), [wyper Social Cleanup](https://wyper.io/how-to-bulk-delete-instagram-posts.html) keeps going through the list in your logged-in browser tab; Instagram's own tool stops at 100 per pass. Free up to 50 removals a day, 💰 for unlimited.
 - To download your archive before you delete anything:
   - From the mobile app, go to `Settings and activity → Accounts Center → Your information and permissions → Download your information`.
 
@@ -1346,6 +1347,7 @@ You might not need to delete your entire account, but consider deleting (or maki
 
 - Manually locate and delete individual posts using [its advanced search](https://twitter.com/search-advanced).
 - Delete in bulk by using [Cyd](https://cyd.social/) , [TweetDelete](https://tweetdelete.net/) or [Tweet Deleter](https://tweetdeleter.com/) 💰.
+- [wyper Social Cleanup](https://wyper.io/cleanup.html) is a Chrome/Firefox extension that bulk-deletes posts, replies, likes and reposts inside your own logged-in tab, without OAuth or handing over your password. Keyword filter, no date filter. Free up to 50 removals a day, 💰 for unlimited.
 
 ##### Mastodon
 
