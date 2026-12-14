@@ -42,7 +42,9 @@
 
 ### 🕒 Darrera actualització
 -   27 de gener de 2026
+
 ---
+
 ## 🧐 Termes útils per aprendre
 
 ### 🎯 Modelatge d'amenaces
@@ -303,10 +305,12 @@ Evita que les invitacions de calendari de persones que no coneixes apareguin aut
 -   [Configuració de](https://calendar.google.com/calendar/r/settings) Google Calendar `→ Configuració d'esdeveniments → Afegeix les invitacions al meu calendari: Quan responc a la invitació per correu electrònic`
 -   Outlook: `Fitxer → Opcions → Calendari → Acceptació o rebuig automàtics → Acceptar/Rebre automàticament i Suprimir les reunions cancel·lades`
 -   iCloud: A iOS: Ves a `Configuració → [El teu nom] → iCloud → Dades emmagatzemades a iCloud: Veure-ho tot → Calendari iCloud → Enviar i rebre → Rebre` i selecciona `Correu electrònic` per a cada compte.
+
 ---
 _👍👍 Enhorabona! Ja has revisat la configuració dels comptes i els dispositius. Ara et mereixes un descans. Quan tornis, repassarem com reaccionar davant de situacions habituals, com ara rebre un missatge sospitós._
 
 ---
+
 ## 💪🏽 Intermedi: Revisió d'hàbits i reflexos
 
 ### 🎣 Vigila amb els intents de suplantació d'identitat (phishing)
