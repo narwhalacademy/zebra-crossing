@@ -1346,6 +1346,7 @@ You might not need to delete your entire account, but consider deleting (or maki
 ##### X/Twitter
 
 - Manually locate and delete individual posts using [its advanced search](https://twitter.com/search-advanced).
+- To [review old replies in your downloaded X archive](https://everposted.com/guides/x#review), open `data/tweets.js` in a text editor and search for a phrase you remember. If you can still open the original conversation, check what you were replying to and who can see it before deciding what to keep.
 - Delete in bulk by using [Cyd](https://cyd.social/) , [TweetDelete](https://tweetdelete.net/) or [Tweet Deleter](https://tweetdeleter.com/) 💰.
 
 ##### Mastodon
