@@ -1380,6 +1380,7 @@ Many social media companies let you restore your deleted account after a specifi
 - Remove any local business reviews you’ve left on Google Maps, Yelp, etc. They might point to your home or frequently visited places.
 - Follow the Cyber Civil Rights Initiative’s [guide to get policy-violating posts/media removed from social networks](https://www.cybercivilrights.org/online-removal).
 - If you want to do it yourself, check out Yael Grauer’s [BADBOOL](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List). (To be 100% thorough, use this on top of paid services with Yael's [Fill in the Gaps chart](https://docs.google.com/spreadsheets/d/115L6LpQg_UX638IyUfdwGhRS7dIU3lKwz6fjAcDtE-0/).)
+- For a free local automation option, [F*ck Data Brokers](https://databrokers.dev/) generates opt-out and deletion requests for hundreds of brokers. It does not verify deletion, and contacting a broker can disclose details if it did not already hold them, so review every recipient and request before sending.
 - If you’re willing to pay 💰, [BADBOOL](https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List?tab=readme-ov-file#additional-options-paid-and-free) recommends using [EasyOptOuts](https://easyoptouts.com/) to remove your information from English-language public and paywalled sites.
 - If you live in the US, [Consumer Reports’ Permission Slip app](https://www.permissionslipcr.com/) (iOS only) helps automate removal requests to 40+ US companies.
 
