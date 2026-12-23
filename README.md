@@ -94,6 +94,7 @@ The first lock is usually your account password. The second lock takes on a diff
 - **Turn on two-factor authentication for the important accounts** you just identified. To find instructions on how to do so:
   - Run an internet search for `two-factor authentication` and the account name
   - Look up the account provider on [2fa.directory](https://2fa.directory)
+- **Not sure which kind of second lock to pick?** The [2FA Method Picker](https://secure-os.org/2fa-method-picker/) asks four quick questions and suggests passkey, security key, authenticator app or SMS, with the trade-offs of each. It runs in your browser and needs no account.
 - **Use an authenticator app if one is available.** They're more secure than using SMS to receive your 2FA code.
   - Recommended apps:
     - [2FAS](https://2fas.com) (if you only use one device to get authentication codes)
